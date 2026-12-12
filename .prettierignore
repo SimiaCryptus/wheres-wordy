@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+vendor/
+.themecad/
+.tartlet/
+tokens.css
+themes.js
+src/words/exclusionDict.txt
+demo/
+e2e/

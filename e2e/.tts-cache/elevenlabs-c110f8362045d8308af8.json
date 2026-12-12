@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Watch your step, though — clicking a piece of gobbledygook deducts negative points, wobbles the tile in red, and resets your streak.",
+  "durationMs": 7520,
+  "createdAt": "2026-12-11T17:50:46.272Z"
+}

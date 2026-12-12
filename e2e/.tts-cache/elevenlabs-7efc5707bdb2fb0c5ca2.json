@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Press Escape or P at any moment to pause the clock, inspect your active stage and difficulty, or open Settings and Controls.",
+  "durationMs": 8560,
+  "createdAt": "2026-12-11T17:50:49.072Z"
+}

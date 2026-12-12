@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-synergy-and-powerups",
+  "title": "Episode 2 — Collisions, Red-Pen Synergy & Powerups",
+  "projectName": "Where's Wordo",
+  "generatedAt": "2026-12-11T18:02:13.134Z",
+  "clockOriginEpochMs": 1797012065264,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 62040,
+    "rawVideoDurationMs": 61520
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 1,
+      "endMs": 2468,
+      "durationMs": 2467,
+      "label": "Collisions & Synergy Powerups"
+    },
+    "gameplay": {
+      "startMs": 2468,
+      "endMs": 57699,
+      "durationMs": 55231,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 57699,
+      "endMs": 61582,
+      "durationMs": 3883,
+      "label": "Explore Where's Wordo"
+    },
+    "sections": [
+      {
+        "title": "Episode 2: Bumper Press colliding physics, Red-Pen True/False synergy, and powerup hotbar",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 61585,
+        "durationMs": 61621
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "Collisions & Synergy Powerups",
+      "startMs": 1,
+      "endMs": 2468,
+      "box": {
+        "x": 167.2,
+        "y": 313.7,
+        "width": 1105.6,
+        "height": 403.5,
+        "normX": 0.1161,
+        "normY": 0.3137,
+        "normWidth": 0.7678,
+        "normHeight": 0.4035
+      },
+      "data": {
+        "badge": "Episode 2",
+        "title": "Collisions & Synergy Powerups",
+        "subtitle": "Experience 2D colliding word tiles, Red-Pen True/False combos, Time Freeze, Loupe Spotlight, and Decoy Purge.",
+        "commands": [
+          "F Red Pen",
+          "1 Freeze",
+          "2 Loupe",
+          "3 Purge"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2467
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 2759,
+      "endMs": 13479,
+      "durationMs": 10720,
+      "data": {
+        "cueIndex": 1,
+        "text": "By Stage Four, Bumper Press, the page comes alive — word tiles drift, gently rotate, and elastically collide while real-world misspellings join the crowd.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "screenshot",
+      "label": "01-bumper-press-collisions",
+      "startMs": 13945,
+      "endMs": 14231,
+      "data": {
+        "slug": "01-bumper-press-collisions",
+        "narrative": "Stage 4 (Bumper Press) with drifting, gently rotating, and elastically colliding word tiles.",
+        "imageRelPath": "screenshots/01-01-bumper-press-collisions.png",
+        "index": 1
+      },
+      "id": 3,
+      "durationMs": 286
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 14231,
+      "endMs": 25031,
+      "durationMs": 10800,
+      "data": {
+        "cueIndex": 2,
+        "text": "Toggle Red Pen mode with F — or right-click and swipe — to cross out fake words. Chain a fake strike with a valid catch within two seconds for a Sharp Eye Sync bonus!",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 4
+    },
+    {
+      "kind": "click",
+      "label": "btn-red-pen",
+      "startMs": 14907,
+      "endMs": 15327,
+      "point": {
+        "x": 1356.6,
+        "y": 972,
+        "normX": 0.9421,
+        "normY": 0.972
+      },
+      "box": {
+        "x": 1285.1,
+        "y": 950,
+        "width": 142.9,
+        "height": 44,
+        "normX": 0.8924,
+        "normY": 0.95,
+        "normWidth": 0.0992,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-red-pen",
+        "className": "red-pen-btn",
+        "text": "🖍️ Red Pen: OFF"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 14231
+      },
+      "id": 5,
+      "durationMs": 420
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 15757,
+      "endMs": 16125,
+      "point": {
+        "x": 867.5,
+        "y": 471.8,
+        "normX": 0.6024,
+        "normY": 0.4718
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 15348
+      },
+      "id": 6,
+      "durationMs": 368
+    },
+    {
+      "kind": "click",
+      "label": "btn-red-pen",
+      "startMs": 17310,
+      "endMs": 17717,
+      "point": {
+        "x": 1360,
+        "y": 972,
+        "normX": 0.9444,
+        "normY": 0.972
+      },
+      "box": {
+        "x": 1291.9,
+        "y": 950,
+        "width": 136.1,
+        "height": 44,
+        "normX": 0.8972,
+        "normY": 0.95,
+        "normWidth": 0.0945,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-red-pen",
+        "className": "red-pen-btn",
+        "text": "🖍️ Red Pen: ON"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 16636
+      },
+      "id": 7,
+      "durationMs": 407
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 18133,
+      "endMs": 18459,
+      "point": {
+        "x": 1183,
+        "y": 755,
+        "normX": 0.8215,
+        "normY": 0.755
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 17735
+      },
+      "id": 8,
+      "durationMs": 326
+    },
+    {
+      "kind": "screenshot",
+      "label": "02-red-pen-synergy",
+      "startMs": 25500,
+      "endMs": 25780,
+      "data": {
+        "slug": "02-red-pen-synergy",
+        "narrative": "Concurrent True + False match triggering Sharp Eye Sync (+150) and charging the Powerup Gauge.",
+        "imageRelPath": "screenshots/02-02-red-pen-synergy.png",
+        "index": 2
+      },
+      "id": 9,
+      "durationMs": 280
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 25961,
+      "endMs": 36681,
+      "durationMs": 10720,
+      "data": {
+        "cueIndex": 3,
+        "text": "Streaks and synergy fill your Powerup Gauge. Press One for Time Freeze to halt motion and timers, then Two for Loupe Spotlight to shimmer every real word on screen.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 10
+    },
+    {
+      "kind": "key",
+      "label": "1",
+      "startMs": 25961,
+      "endMs": 26282,
+      "data": {
+        "key": "1"
+      },
+      "id": 11,
+      "durationMs": 321
+    },
+    {
+      "kind": "key",
+      "label": "1",
+      "startMs": 26746,
+      "endMs": 27060,
+      "data": {
+        "key": "1"
+      },
+      "id": 12,
+      "durationMs": 314
+    },
+    {
+      "kind": "screenshot",
+      "label": "03-loupe-and-freeze",
+      "startMs": 37149,
+      "endMs": 37434,
+      "data": {
+        "slug": "03-loupe-and-freeze",
+        "narrative": "Time Freeze and Loupe Spotlight active together — motion halted and valid words glowing gold.",
+        "imageRelPath": "screenshots/03-03-loupe-and-freeze.png",
+        "index": 3
+      },
+      "id": 13,
+      "durationMs": 285
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 37434,
+      "endMs": 45274,
+      "durationMs": 7840,
+      "data": {
+        "cueIndex": 4,
+        "text": "Need instant breathing room? Trigger Decoy Purge in slot Three to red-pen and sweep half the impostors off the page at once.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 14
+    },
+    {
+      "kind": "key",
+      "label": "1",
+      "startMs": 37434,
+      "endMs": 37738,
+      "data": {
+        "key": "1"
+      },
+      "id": 15,
+      "durationMs": 304
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 38666,
+      "endMs": 38997,
+      "point": {
+        "x": 1117.9,
+        "y": 359.2,
+        "normX": 0.7763,
+        "normY": 0.3592
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 38252
+      },
+      "id": 16,
+      "durationMs": 331
+    },
+    {
+      "kind": "screenshot",
+      "label": "04-decoy-purge",
+      "startMs": 45741,
+      "endMs": 46035,
+      "data": {
+        "slug": "04-decoy-purge",
+        "narrative": "Decoy Purge sweeping away half the decoys to leave real words wide open.",
+        "imageRelPath": "screenshots/04-04-decoy-purge.png",
+        "index": 4
+      },
+      "id": 17,
+      "durationMs": 294
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 46035,
+      "endMs": 57235,
+      "durationMs": 11200,
+      "data": {
+        "cueIndex": 5,
+        "text": "Combining Red-Pen strikes with valid catches turns dense colliding crowds into high-scoring combo chains. Next, let us explore tricky misspellings and Classic Static Page mode.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 18
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Where's Wordo",
+      "startMs": 57699,
+      "endMs": 61582,
+      "box": {
+        "x": 168.4,
+        "y": 276.8,
+        "width": 1103.2,
+        "height": 482.4,
+        "normX": 0.1169,
+        "normY": 0.2768,
+        "normWidth": 0.7661,
+        "normHeight": 0.4824
+      },
+      "data": {
+        "heading": "Explore Where's Wordo",
+        "repoUrl": "https://games.cognotik.com/games/wheres-wordy/",
+        "installCmd": "./serve",
+        "theme": "newGame",
+        "qrBox": {
+          "x": 949,
+          "y": 375.8,
+          "width": 252.7,
+          "height": 279.4,
+          "normX": 0.659,
+          "normY": 0.3758,
+          "normWidth": 0.1755,
+          "normHeight": 0.2794
+        }
+      },
+      "id": 19,
+      "durationMs": 3883
+    }
+  ]
+}

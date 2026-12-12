@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "projectName": "Where's Wordo",
+  "generatedAt": "2026-12-11T18:04:28.818Z",
+  "episodes": [
+    {
+      "slug": "01-spotting-valid-words",
+      "title": "Episode 1 — Spotting Valid Words",
+      "duration": "69.1s",
+      "durationSec": 69.08,
+      "provider": "elevenlabs",
+      "cueCount": 6,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    },
+    {
+      "slug": "02-synergy-and-powerups",
+      "title": "Episode 2 — Collisions, Red-Pen Synergy & Powerups",
+      "duration": "62.0s",
+      "durationSec": 62.04,
+      "provider": "elevenlabs",
+      "cueCount": 5,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    },
+    {
+      "slug": "03-modes-and-classic-page",
+      "title": "Episode 3 — Misspellings & Classic Static Page",
+      "duration": "62.4s",
+      "durationSec": 62.36,
+      "provider": "elevenlabs",
+      "cueCount": 5,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    },
+    {
+      "slug": "04-themes-and-adaptive-audio",
+      "title": "Episode 4 — Themes & Adaptive Soundtrack",
+      "duration": "61.2s",
+      "durationSec": 61.24,
+      "provider": "elevenlabs",
+      "cueCount": 5,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    }
+  ]
+}

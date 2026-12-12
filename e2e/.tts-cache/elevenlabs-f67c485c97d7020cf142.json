@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "That wraps up our tour of Where's Wordo! Grab your magnifying glass, pick a theme, and see how many real words you can spot in the crowd.",
+  "durationMs": 8000,
+  "createdAt": "2026-12-11T17:55:14.883Z"
+}

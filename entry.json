@@ -1,0 +1,21 @@
+{
+  "id": "wheres-wordy",
+  "title": "Where's Wordo",
+  "category": "game",
+  "href": "index.html",
+  "readme": "COGNOTIK.md",
+  "video": "demo/demo.mp4",
+  "thumbnail": "logo.svg",
+  "screenshots": [
+    "demo/series/04-themes-and-adaptive-audio/screenshots/01-01-storybook-theme.png",
+    "demo/series/01-spotting-valid-words/screenshots/03-03-valid-word-streak.png",
+    "demo/series/02-synergy-and-powerups/screenshots/03-03-loupe-and-freeze.png",
+    "demo/series/03-modes-and-classic-page/screenshots/02-02-classic-static-page.png",
+    "demo/series/04-themes-and-adaptive-audio/screenshots/03-03-questlog-and-synth.png"
+  ],
+  "order": 22,
+  "section": "games",
+  "icon": "WW",
+  "launchLabel": "Open Where's Wordo",
+  "pitch": "Scan a bustling, storybook-style word cloud to spot real English words hidden among gobbledygook and sneaky misspellings before they drift, collide, and fade away."
+}

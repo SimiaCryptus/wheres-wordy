@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Scan the static page at your own pace, catching the red-and-white-striped Wordo for two-and-a-half times points while circling every remaining valid word.",
+  "durationMs": 8880,
+  "createdAt": "2026-12-11T17:53:44.411Z"
+}

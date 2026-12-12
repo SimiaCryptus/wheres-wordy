@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-spotting-valid-words",
+  "title": "Episode 1 — Spotting Valid Words",
+  "projectName": "Where's Wordo",
+  "generatedAt": "2026-12-11T18:01:05.180Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 5
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 69.08,
+    "cueCount": 6
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 1: Welcome overlay, valid word streak, false-positive penalty, and pause",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Where's Wordo welcome overlay with Signature/Classic ruleset toggle, mode selector, and difficulty presets.",
+          "imageRelPath": "screenshots/01-01-welcome-screen.png",
+          "alt": "Where's Wordo welcome overlay with Signature/Classic ruleset toggle, mode selector, and difficulty presets."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Stage 1 (The Quiet Page) live word cloud mixing everyday English words with gobbledygook decoys.",
+          "imageRelPath": "screenshots/02-02-quiet-page-crowd.png",
+          "alt": "Stage 1 (The Quiet Page) live word cloud mixing everyday English words with gobbledygook decoys."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Ink-stamp bursts and rising score telemetry after collecting three consecutive valid words.",
+          "imageRelPath": "screenshots/03-03-valid-word-streak.png",
+          "alt": "Ink-stamp bursts and rising score telemetry after collecting three consecutive valid words."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Negative-point penalty popup and red wobble feedback after clicking a gobbledygook decoy.",
+          "imageRelPath": "screenshots/04-04-false-positive-penalty.png",
+          "alt": "Negative-point penalty popup and red wobble feedback after clicking a gobbledygook decoy."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Clean Pause modal showing active stage and difficulty with Resume, Restart, Settings, and Main Menu actions.",
+          "imageRelPath": "screenshots/05-05-pause-overlay.png",
+          "alt": "Clean Pause modal showing active stage and difficulty with Resume, Restart, Settings, and Main Menu actions."
+        }
+      ],
+      "durationMs": 68702
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Under the hood, a three-layer procedural Tartlet soundtrack reacts live to your stage, streak, and countdown timer. Open the Soundtrack Synth drawer to inspect or tweak the live music.",
+  "durationMs": 11200,
+  "createdAt": "2026-12-11T17:55:11.858Z"
+}

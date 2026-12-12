@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Hit Play to open Stage One, The Quiet Page. Words pop into the crowd and fade over time, while the top bar tracks your score, progress, countdown timer, and streak multiplier.",
+  "durationMs": 12000,
+  "createdAt": "2026-12-11T17:50:39.922Z"
+}

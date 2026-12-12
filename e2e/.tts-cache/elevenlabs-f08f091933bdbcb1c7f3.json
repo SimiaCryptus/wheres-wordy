@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Toggle Red Pen mode with F — or right-click and swipe — to cross out fake words. Chain a fake strike with a valid catch within two seconds for a Sharp Eye Sync bonus!",
+  "durationMs": 10800,
+  "createdAt": "2026-12-11T17:52:14.752Z"
+}

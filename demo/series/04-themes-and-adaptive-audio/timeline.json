@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 1,
+  "slug": "04-themes-and-adaptive-audio",
+  "title": "Episode 4 — Themes & Adaptive Soundtrack",
+  "projectName": "Where's Wordo",
+  "generatedAt": "2026-12-11T18:04:28.393Z",
+  "clockOriginEpochMs": 1797012201377,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 61240,
+    "rawVideoDurationMs": 60720
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 2,
+      "endMs": 2469,
+      "durationMs": 2467,
+      "label": "Themes & Adaptive Soundtrack"
+    },
+    "gameplay": {
+      "startMs": 2469,
+      "endMs": 56871,
+      "durationMs": 54402,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 56871,
+      "endMs": 60751,
+      "durationMs": 3880,
+      "label": "Explore Where's Wordo"
+    },
+    "sections": [
+      {
+        "title": "Episode 4: Live ThemeCAD theme switching (Storybook, Synthwave, Quest Log) and Tartlet Synth drawer",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 60752,
+        "durationMs": 60793
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "Themes & Adaptive Soundtrack",
+      "startMs": 2,
+      "endMs": 2469,
+      "box": {
+        "x": 167.2,
+        "y": 313.7,
+        "width": 1105.6,
+        "height": 403.5,
+        "normX": 0.1161,
+        "normY": 0.3137,
+        "normWidth": 0.7678,
+        "normHeight": 0.4035
+      },
+      "data": {
+        "badge": "Episode 4",
+        "title": "Themes & Adaptive Soundtrack",
+        "subtitle": "Switch live across Storybook, Synthwave, and Quest Log palettes and open the procedural Tartlet Synth drawer.",
+        "commands": [
+          "⚙ Settings",
+          "9 Themes",
+          "Tartlet Synth"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2467
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 2736,
+      "endMs": 13136,
+      "durationMs": 10400,
+      "data": {
+        "cueIndex": 1,
+        "text": "Where's Wordo ships with nine perceptual color palettes solved for crisp reading contrast — including all eight canonical Cognotik themes plus our signature Storybook palette.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 13592,
+      "endMs": 21752,
+      "durationMs": 8160,
+      "data": {
+        "cueIndex": 2,
+        "text": "Open Settings to switch into Storybook mode — warm illustrated-book cream paper paired with bold crimson and cobalt ink.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 3
+    },
+    {
+      "kind": "click",
+      "label": "btn-settings",
+      "startMs": 14273,
+      "endMs": 14690,
+      "point": {
+        "x": 1306,
+        "y": 28,
+        "normX": 0.9069,
+        "normY": 0.028
+      },
+      "box": {
+        "x": 1284,
+        "y": 6,
+        "width": 44,
+        "height": 44,
+        "normX": 0.8917,
+        "normY": 0.006,
+        "normWidth": 0.0306,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-settings",
+        "className": "icon-btn",
+        "ariaLabel": "Open settings",
+        "text": "⚙"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 13592
+      },
+      "id": 4,
+      "durationMs": 417
+    },
+    {
+      "kind": "click",
+      "label": "Storybook",
+      "startMs": 16116,
+      "endMs": 16632,
+      "point": {
+        "x": 886.5,
+        "y": 752,
+        "normX": 0.6156,
+        "normY": 0.752
+      },
+      "box": {
+        "x": 844.6,
+        "y": 735,
+        "width": 83.7,
+        "height": 34,
+        "normX": 0.5866,
+        "normY": 0.735,
+        "normWidth": 0.0581,
+        "normHeight": 0.034
+      },
+      "target": {
+        "tag": "button",
+        "className": "swatch-btn",
+        "text": "Storybook"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 14699
+      },
+      "id": 5,
+      "durationMs": 516
+    },
+    {
+      "kind": "click",
+      "label": "Close",
+      "startMs": 18048,
+      "endMs": 18558,
+      "point": {
+        "x": 927,
+        "y": 138,
+        "normX": 0.6438,
+        "normY": 0.138
+      },
+      "box": {
+        "x": 905,
+        "y": 116,
+        "width": 44,
+        "height": 44,
+        "normX": 0.6285,
+        "normY": 0.116,
+        "normWidth": 0.0306,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "icon-btn",
+        "ariaLabel": "Close",
+        "text": "✕"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 16632
+      },
+      "id": 6,
+      "durationMs": 510
+    },
+    {
+      "kind": "screenshot",
+      "label": "01-storybook-theme",
+      "startMs": 22230,
+      "endMs": 22496,
+      "data": {
+        "slug": "01-storybook-theme",
+        "narrative": "Signature Storybook theme: warm cream illustrated-book paper with crimson and cobalt ink accents.",
+        "imageRelPath": "screenshots/01-01-storybook-theme.png",
+        "index": 1
+      },
+      "id": 7,
+      "durationMs": 266
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 22497,
+      "endMs": 32737,
+      "durationMs": 10240,
+      "data": {
+        "cueIndex": 3,
+        "text": "Every theme updates the live Canvas backdrop, word badges, and controls instantly without reloading — from ultraviolet Synthwave to warm Quest Log parchment.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 8
+    },
+    {
+      "kind": "click",
+      "label": "btn-settings",
+      "startMs": 23172,
+      "endMs": 23583,
+      "point": {
+        "x": 1306,
+        "y": 28,
+        "normX": 0.9069,
+        "normY": 0.028
+      },
+      "box": {
+        "x": 1284,
+        "y": 6,
+        "width": 44,
+        "height": 44,
+        "normX": 0.8917,
+        "normY": 0.006,
+        "normWidth": 0.0306,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-settings",
+        "className": "icon-btn",
+        "ariaLabel": "Open settings",
+        "text": "⚙"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 22497
+      },
+      "id": 9,
+      "durationMs": 411
+    },
+    {
+      "kind": "click",
+      "label": "Synthwave",
+      "startMs": 24967,
+      "endMs": 25469,
+      "point": {
+        "x": 814.5,
+        "y": 712,
+        "normX": 0.5656,
+        "normY": 0.712
+      },
+      "box": {
+        "x": 770.9,
+        "y": 695,
+        "width": 87.1,
+        "height": 34,
+        "normX": 0.5354,
+        "normY": 0.695,
+        "normWidth": 0.0605,
+        "normHeight": 0.034
+      },
+      "target": {
+        "tag": "button",
+        "className": "swatch-btn",
+        "text": "Synthwave"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 23583
+      },
+      "id": 10,
+      "durationMs": 502
+    },
+    {
+      "kind": "click",
+      "label": "Close",
+      "startMs": 26813,
+      "endMs": 27314,
+      "point": {
+        "x": 927,
+        "y": 138,
+        "normX": 0.6438,
+        "normY": 0.138
+      },
+      "box": {
+        "x": 905,
+        "y": 116,
+        "width": 44,
+        "height": 44,
+        "normX": 0.6285,
+        "normY": 0.116,
+        "normWidth": 0.0306,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "icon-btn",
+        "ariaLabel": "Close",
+        "text": "✕"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 25469
+      },
+      "id": 11,
+      "durationMs": 501
+    },
+    {
+      "kind": "screenshot",
+      "label": "02-synthwave-theme",
+      "startMs": 33210,
+      "endMs": 33452,
+      "data": {
+        "slug": "02-synthwave-theme",
+        "narrative": "Synthwave theme transforming the entire Canvas playfield and HUD into ultraviolet neon.",
+        "imageRelPath": "screenshots/02-02-synthwave-theme.png",
+        "index": 2
+      },
+      "id": 12,
+      "durationMs": 242
+    },
+    {
+      "kind": "click",
+      "label": "btn-settings",
+      "startMs": 34120,
+      "endMs": 34532,
+      "point": {
+        "x": 1306,
+        "y": 28,
+        "normX": 0.9069,
+        "normY": 0.028
+      },
+      "box": {
+        "x": 1284,
+        "y": 6,
+        "width": 44,
+        "height": 44,
+        "normX": 0.8917,
+        "normY": 0.006,
+        "normWidth": 0.0306,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-settings",
+        "className": "icon-btn",
+        "ariaLabel": "Open settings",
+        "text": "⚙"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 33452
+      },
+      "id": 13,
+      "durationMs": 412
+    },
+    {
+      "kind": "click",
+      "label": "Quest Log",
+      "startMs": 35943,
+      "endMs": 36445,
+      "point": {
+        "x": 711.3,
+        "y": 752,
+        "normX": 0.494,
+        "normY": 0.752
+      },
+      "box": {
+        "x": 669.5,
+        "y": 735,
+        "width": 83.7,
+        "height": 34,
+        "normX": 0.4649,
+        "normY": 0.735,
+        "normWidth": 0.0581,
+        "normHeight": 0.034
+      },
+      "target": {
+        "tag": "button",
+        "className": "swatch-btn",
+        "text": "Quest Log"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 34532
+      },
+      "id": 14,
+      "durationMs": 502
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 36445,
+      "endMs": 47645,
+      "durationMs": 11200,
+      "data": {
+        "cueIndex": 4,
+        "text": "Under the hood, a three-layer procedural Tartlet soundtrack reacts live to your stage, streak, and countdown timer. Open the Soundtrack Synth drawer to inspect or tweak the live music.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 15
+    },
+    {
+      "kind": "click",
+      "label": "btn-toggle-synth",
+      "startMs": 37796,
+      "endMs": 38296,
+      "point": {
+        "x": 718,
+        "y": 796,
+        "normX": 0.4986,
+        "normY": 0.796
+      },
+      "box": {
+        "x": 504,
+        "y": 777,
+        "width": 428,
+        "height": 38,
+        "normX": 0.35,
+        "normY": 0.777,
+        "normWidth": 0.2972,
+        "normHeight": 0.038
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-toggle-synth",
+        "className": "btn-secondary small-btn",
+        "text": "Toggle Soundtrack Synth"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 36445
+      },
+      "id": 16,
+      "durationMs": 500
+    },
+    {
+      "kind": "click",
+      "label": "Close",
+      "startMs": 39628,
+      "endMs": 40126,
+      "point": {
+        "x": 927,
+        "y": 138,
+        "normX": 0.6438,
+        "normY": 0.138
+      },
+      "box": {
+        "x": 905,
+        "y": 116,
+        "width": 44,
+        "height": 44,
+        "normX": 0.6285,
+        "normY": 0.116,
+        "normWidth": 0.0306,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "className": "icon-btn",
+        "ariaLabel": "Close",
+        "text": "✕"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 38302
+      },
+      "id": 17,
+      "durationMs": 498
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 40538,
+      "endMs": 40914,
+      "point": {
+        "x": 582.5,
+        "y": 815.3,
+        "normX": 0.4045,
+        "normY": 0.8153
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 40136
+      },
+      "id": 18,
+      "durationMs": 376
+    },
+    {
+      "kind": "screenshot",
+      "label": "03-questlog-and-synth",
+      "startMs": 48131,
+      "endMs": 48404,
+      "data": {
+        "slug": "03-questlog-and-synth",
+        "narrative": "Quest Log warm parchment theme with the live Tartlet Soundtrack Synth drawer open during gameplay.",
+        "imageRelPath": "screenshots/03-03-questlog-and-synth.png",
+        "index": 3
+      },
+      "id": 19,
+      "durationMs": 273
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 48404,
+      "endMs": 56404,
+      "durationMs": 8000,
+      "data": {
+        "cueIndex": 5,
+        "text": "That wraps up our tour of Where's Wordo! Grab your magnifying glass, pick a theme, and see how many real words you can spot in the crowd.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 20
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Where's Wordo",
+      "startMs": 56871,
+      "endMs": 60751,
+      "box": {
+        "x": 167.2,
+        "y": 273.8,
+        "width": 1105.6,
+        "height": 483.4,
+        "normX": 0.1161,
+        "normY": 0.2738,
+        "normWidth": 0.7678,
+        "normHeight": 0.4834
+      },
+      "data": {
+        "heading": "Explore Where's Wordo",
+        "repoUrl": "https://games.cognotik.com/games/wheres-wordy/",
+        "installCmd": "./serve",
+        "theme": "questLog",
+        "qrBox": {
+          "x": 949,
+          "y": 375.8,
+          "width": 252.7,
+          "height": 279.4,
+          "normX": 0.659,
+          "normY": 0.3758,
+          "normWidth": 0.1755,
+          "normHeight": 0.2794
+        }
+      },
+      "id": 21,
+      "durationMs": 3880
+    }
+  ]
+}

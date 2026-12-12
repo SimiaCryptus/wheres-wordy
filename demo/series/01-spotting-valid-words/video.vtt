@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00:03.057 --> 00:00:12.417
+Welcome to Where's Wordo — a bustling, storybook-style word cloud where you spot real English words hidden among gobbledygook and sneaky misspellings.
+
+2
+00:00:13.083 --> 00:00:25.083
+Hit Play to open Stage One, The Quiet Page. Words pop into the crowd and fade over time, while the top bar tracks your score, progress, countdown timer, and streak multiplier.
+
+3
+00:00:25.820 --> 00:00:35.420
+Tap or click real English words to collect them with an ink-stamp burst. Catching words quickly earns a Fresh Catch speed bonus and ramps up your streak multiplier.
+
+4
+00:00:36.173 --> 00:00:43.693
+Watch your step, though — clicking a piece of gobbledygook deducts negative points, wobbles the tile in red, and resets your streak.
+
+5
+00:00:44.408 --> 00:00:52.968
+Press Escape or P at any moment to pause the clock, inspect your active stage and difficulty, or open Settings and Controls.
+
+6
+00:00:55.646 --> 00:01:04.286
+That is the core seek-and-find loop of Where's Wordo. Next, we will jump into colliding word physics, Red-Pen combos, and powerups.
+

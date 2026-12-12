@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "That is the core seek-and-find loop of Where's Wordo. Next, we will jump into colliding word physics, Red-Pen combos, and powerups.",
+  "durationMs": 8640,
+  "createdAt": "2026-12-11T17:50:52.254Z"
+}

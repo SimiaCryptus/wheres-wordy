@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-spotting-valid-words",
+  "title": "Episode 1 — Spotting Valid Words",
+  "projectName": "Where's Wordo",
+  "generatedAt": "2026-12-11T18:01:05.178Z",
+  "clockOriginEpochMs": 1797011989800,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 69080,
+    "rawVideoDurationMs": 68560
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 9,
+      "endMs": 2529,
+      "durationMs": 2520,
+      "label": "Spotting Valid Words"
+    },
+    "gameplay": {
+      "startMs": 2529,
+      "endMs": 64769,
+      "durationMs": 62240,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 64769,
+      "endMs": 68657,
+      "durationMs": 3888,
+      "label": "Explore Where's Wordo"
+    },
+    "sections": [
+      {
+        "title": "Episode 1: Welcome overlay, valid word streak, false-positive penalty, and pause",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 68659,
+        "durationMs": 68702
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "Spotting Valid Words",
+      "startMs": 9,
+      "endMs": 2529,
+      "box": {
+        "x": 167.2,
+        "y": 313.7,
+        "width": 1105.6,
+        "height": 403.5,
+        "normX": 0.1161,
+        "normY": 0.3137,
+        "normWidth": 0.7678,
+        "normHeight": 0.4035
+      },
+      "data": {
+        "badge": "Episode 1",
+        "title": "Spotting Valid Words",
+        "subtitle": "Scan The Quiet Page, collect real English words before they fade, avoid gobbledygook traps, and pause anytime.",
+        "commands": [
+          "Click / Tap",
+          "Fresh Catch",
+          "Esc Pause"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2520
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 3057,
+      "endMs": 12417,
+      "durationMs": 9360,
+      "data": {
+        "cueIndex": 1,
+        "text": "Welcome to Where's Wordo — a bustling, storybook-style word cloud where you spot real English words hidden among gobbledygook and sneaky misspellings.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "screenshot",
+      "label": "01-welcome-screen",
+      "startMs": 12882,
+      "endMs": 13083,
+      "data": {
+        "slug": "01-welcome-screen",
+        "narrative": "Where's Wordo welcome overlay with Signature/Classic ruleset toggle, mode selector, and difficulty presets.",
+        "imageRelPath": "screenshots/01-01-welcome-screen.png",
+        "index": 1
+      },
+      "id": 3,
+      "durationMs": 201
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 13083,
+      "endMs": 25083,
+      "durationMs": 12000,
+      "data": {
+        "cueIndex": 2,
+        "text": "Hit Play to open Stage One, The Quiet Page. Words pop into the crowd and fade over time, while the top bar tracks your score, progress, countdown timer, and streak multiplier.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 4
+    },
+    {
+      "kind": "click",
+      "label": "btn-play",
+      "startMs": 14557,
+      "endMs": 15235,
+      "point": {
+        "x": 603,
+        "y": 713.4,
+        "normX": 0.4188,
+        "normY": 0.7134
+      },
+      "box": {
+        "x": 491,
+        "y": 691.4,
+        "width": 224,
+        "height": 44,
+        "normX": 0.341,
+        "normY": 0.6914,
+        "normWidth": 0.1556,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-play",
+        "className": "btn-primary",
+        "text": "Play"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 13084
+      },
+      "id": 5,
+      "durationMs": 678
+    },
+    {
+      "kind": "screenshot",
+      "label": "02-quiet-page-crowd",
+      "startMs": 25546,
+      "endMs": 25820,
+      "data": {
+        "slug": "02-quiet-page-crowd",
+        "narrative": "Stage 1 (The Quiet Page) live word cloud mixing everyday English words with gobbledygook decoys.",
+        "imageRelPath": "screenshots/02-02-quiet-page-crowd.png",
+        "index": 2
+      },
+      "id": 6,
+      "durationMs": 274
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 25820,
+      "endMs": 35420,
+      "durationMs": 9600,
+      "data": {
+        "cueIndex": 3,
+        "text": "Tap or click real English words to collect them with an ink-stamp burst. Catching words quickly earns a Fresh Catch speed bonus and ramps up your streak multiplier.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 7
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 26231,
+      "endMs": 26573,
+      "point": {
+        "x": 74.9,
+        "y": 805.2,
+        "normX": 0.052,
+        "normY": 0.8052
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 25828
+      },
+      "id": 8,
+      "durationMs": 342
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 27413,
+      "endMs": 27747,
+      "point": {
+        "x": 381.5,
+        "y": 240.5,
+        "normX": 0.2649,
+        "normY": 0.2405
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 27008
+      },
+      "id": 9,
+      "durationMs": 334
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 28588,
+      "endMs": 28917,
+      "point": {
+        "x": 119.4,
+        "y": 341.7,
+        "normX": 0.0829,
+        "normY": 0.3417
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 28179
+      },
+      "id": 10,
+      "durationMs": 329
+    },
+    {
+      "kind": "screenshot",
+      "label": "03-valid-word-streak",
+      "startMs": 35906,
+      "endMs": 36173,
+      "data": {
+        "slug": "03-valid-word-streak",
+        "narrative": "Ink-stamp bursts and rising score telemetry after collecting three consecutive valid words.",
+        "imageRelPath": "screenshots/03-03-valid-word-streak.png",
+        "index": 3
+      },
+      "id": 11,
+      "durationMs": 267
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 36173,
+      "endMs": 43693,
+      "durationMs": 7520,
+      "data": {
+        "cueIndex": 4,
+        "text": "Watch your step, though — clicking a piece of gobbledygook deducts negative points, wobbles the tile in red, and resets your streak.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 12
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 36582,
+      "endMs": 36909,
+      "point": {
+        "x": 588.1,
+        "y": 830.7,
+        "normX": 0.4084,
+        "normY": 0.8307
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 36178
+      },
+      "id": 13,
+      "durationMs": 327
+    },
+    {
+      "kind": "screenshot",
+      "label": "04-false-positive-penalty",
+      "startMs": 44161,
+      "endMs": 44407,
+      "data": {
+        "slug": "04-false-positive-penalty",
+        "narrative": "Negative-point penalty popup and red wobble feedback after clicking a gobbledygook decoy.",
+        "imageRelPath": "screenshots/04-04-false-positive-penalty.png",
+        "index": 4
+      },
+      "id": 14,
+      "durationMs": 246
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 44408,
+      "endMs": 52968,
+      "durationMs": 8560,
+      "data": {
+        "cueIndex": 5,
+        "text": "Press Escape or P at any moment to pause the clock, inspect your active stage and difficulty, or open Settings and Controls.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 15
+    },
+    {
+      "kind": "key",
+      "label": "Escape",
+      "startMs": 44408,
+      "endMs": 44710,
+      "data": {
+        "key": "Escape"
+      },
+      "id": 16,
+      "durationMs": 302
+    },
+    {
+      "kind": "screenshot",
+      "label": "05-pause-overlay",
+      "startMs": 53434,
+      "endMs": 53739,
+      "data": {
+        "slug": "05-pause-overlay",
+        "narrative": "Clean Pause modal showing active stage and difficulty with Resume, Restart, Settings, and Main Menu actions.",
+        "imageRelPath": "screenshots/05-05-pause-overlay.png",
+        "index": 5
+      },
+      "id": 17,
+      "durationMs": 305
+    },
+    {
+      "kind": "click",
+      "label": "btn-resume",
+      "startMs": 55126,
+      "endMs": 55639,
+      "point": {
+        "x": 720,
+        "y": 461.5,
+        "normX": 0.5,
+        "normY": 0.4615
+      },
+      "box": {
+        "x": 541,
+        "y": 439.5,
+        "width": 358,
+        "height": 44,
+        "normX": 0.3757,
+        "normY": 0.4395,
+        "normWidth": 0.2486,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-resume",
+        "className": "btn-primary",
+        "text": "Resume"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 53739
+      },
+      "id": 18,
+      "durationMs": 513
+    },
+    {
+      "kind": "narration",
+      "label": "cue-6",
+      "startMs": 55646,
+      "endMs": 64286,
+      "durationMs": 8640,
+      "data": {
+        "cueIndex": 6,
+        "text": "That is the core seek-and-find loop of Where's Wordo. Next, we will jump into colliding word physics, Red-Pen combos, and powerups.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 19
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Where's Wordo",
+      "startMs": 64769,
+      "endMs": 68657,
+      "box": {
+        "x": 168.4,
+        "y": 276.8,
+        "width": 1103.2,
+        "height": 482.4,
+        "normX": 0.1169,
+        "normY": 0.2768,
+        "normWidth": 0.7661,
+        "normHeight": 0.4824
+      },
+      "data": {
+        "heading": "Explore Where's Wordo",
+        "repoUrl": "https://games.cognotik.com/games/wheres-wordy/",
+        "installCmd": "./serve",
+        "theme": "newGame",
+        "qrBox": {
+          "x": 949,
+          "y": 375.8,
+          "width": 252.7,
+          "height": 279.4,
+          "normX": 0.659,
+          "normY": 0.3758,
+          "normWidth": 0.1755,
+          "normHeight": 0.2794
+        }
+      },
+      "id": 20,
+      "durationMs": 3888
+    }
+  ]
+}

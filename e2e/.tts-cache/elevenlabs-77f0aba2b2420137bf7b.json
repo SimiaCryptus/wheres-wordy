@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Tap or click real English words to collect them with an ink-stamp burst. Catching words quickly earns a Fresh Catch speed bonus and ramps up your streak multiplier.",
+  "durationMs": 9600,
+  "createdAt": "2026-12-11T17:50:43.265Z"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "wheres-wordy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "setup": "./setup",
+    "serve": "npx --yes http-server . -p ${PORT:-8080} -c-1",
+    "dev": "npm run serve",
+    "build": "node scripts/build.mjs",
+    "preview": "npx --yes http-server dist -p ${PORT:-8080} -c-1",
+    "test": "node --test tests/**/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage tests/**/*.test.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "solve:theme": "node .themecad/themecad.mjs solve theme.themecad.js --strict --json",
+    "check:audio": "node .tartlet/tartlet.mjs check audio/soundtrack.tartlet --json && node .tartlet/tartlet.mjs sanity audio/soundtrack.tartlet --cycles 8",
+    "check": "./check"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^9.0.0",
+    "http-server": "^14.1.1",
+    "prettier": "^3.8.4"
+  }
+}

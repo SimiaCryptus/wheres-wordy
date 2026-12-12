@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-modes-and-classic-page",
+  "title": "Episode 3 — Misspellings & Classic Static Page",
+  "projectName": "Where's Wordo",
+  "generatedAt": "2026-12-11T18:03:21.292Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 4
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 62.36,
+    "cueCount": 5
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 3: Stage 5 misspelling correction feedback, Classic Static Page mode, and victory review",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Stage 5 (Proofreader's Rush) displaying an instant misspelling correction tag after a decoy click.",
+          "imageRelPath": "screenshots/01-01-proofreaders-rush.png",
+          "alt": "Stage 5 (Proofreader's Rush) displaying an instant misspelling correction tag after a decoy click."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Classic Static Page mode (?classic=1) with the CLASSIC HUD badge, non-fading crowd, and hidden striped Wordo.",
+          "imageRelPath": "screenshots/02-02-classic-static-page.png",
+          "alt": "Classic Static Page mode (?classic=1) with the CLASSIC HUD badge, non-fading crowd, and hidden striped Wordo."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Catching the striped Wordo bonus target and collecting valid words on the Classic Static Page.",
+          "imageRelPath": "screenshots/03-03-classic-progress.png",
+          "alt": "Catching the striped Wordo bonus target and collecting valid words on the Classic Static Page."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Stage Clear victory modal displaying star rating, score vs. isolated Classic personal best, accuracy, and Share Setup.",
+          "imageRelPath": "screenshots/04-04-stage-clear-modal.png",
+          "alt": "Stage Clear victory modal displaying star rating, score vs. isolated Classic personal best, accuracy, and Share Setup."
+        }
+      ],
+      "durationMs": 61904
+    }
+  ]
+}

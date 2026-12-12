@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-synergy-and-powerups",
+  "title": "Episode 2 — Collisions, Red-Pen Synergy & Powerups",
+  "projectName": "Where's Wordo",
+  "generatedAt": "2026-12-11T18:02:13.137Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 4
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 62.04,
+    "cueCount": 5
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 2: Bumper Press colliding physics, Red-Pen True/False synergy, and powerup hotbar",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Stage 4 (Bumper Press) with drifting, gently rotating, and elastically colliding word tiles.",
+          "imageRelPath": "screenshots/01-01-bumper-press-collisions.png",
+          "alt": "Stage 4 (Bumper Press) with drifting, gently rotating, and elastically colliding word tiles."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Concurrent True + False match triggering Sharp Eye Sync (+150) and charging the Powerup Gauge.",
+          "imageRelPath": "screenshots/02-02-red-pen-synergy.png",
+          "alt": "Concurrent True + False match triggering Sharp Eye Sync (+150) and charging the Powerup Gauge."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Time Freeze and Loupe Spotlight active together — motion halted and valid words glowing gold.",
+          "imageRelPath": "screenshots/03-03-loupe-and-freeze.png",
+          "alt": "Time Freeze and Loupe Spotlight active together — motion halted and valid words glowing gold."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Decoy Purge sweeping away half the decoys to leave real words wide open.",
+          "imageRelPath": "screenshots/04-04-decoy-purge.png",
+          "alt": "Decoy Purge sweeping away half the decoys to leave real words wide open."
+        }
+      ],
+      "durationMs": 61621
+    }
+  ]
+}

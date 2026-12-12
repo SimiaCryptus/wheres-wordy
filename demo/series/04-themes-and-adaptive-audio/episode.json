@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "slug": "04-themes-and-adaptive-audio",
+  "title": "Episode 4 — Themes & Adaptive Soundtrack",
+  "projectName": "Where's Wordo",
+  "generatedAt": "2026-12-11T18:04:28.395Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 3
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 61.24,
+    "cueCount": 5
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 4: Live ThemeCAD theme switching (Storybook, Synthwave, Quest Log) and Tartlet Synth drawer",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Signature Storybook theme: warm cream illustrated-book paper with crimson and cobalt ink accents.",
+          "imageRelPath": "screenshots/01-01-storybook-theme.png",
+          "alt": "Signature Storybook theme: warm cream illustrated-book paper with crimson and cobalt ink accents."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Synthwave theme transforming the entire Canvas playfield and HUD into ultraviolet neon.",
+          "imageRelPath": "screenshots/02-02-synthwave-theme.png",
+          "alt": "Synthwave theme transforming the entire Canvas playfield and HUD into ultraviolet neon."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Quest Log warm parchment theme with the live Tartlet Soundtrack Synth drawer open during gameplay.",
+          "imageRelPath": "screenshots/03-03-questlog-and-synth.png",
+          "alt": "Quest Log warm parchment theme with the live Tartlet Soundtrack Synth drawer open during gameplay."
+        }
+      ],
+      "durationMs": 60793
+    }
+  ]
+}

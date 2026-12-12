@@ -1,0 +1,66 @@
+// Where's Wordo — Playful Storybook Crowd-Scene Soundtrack (C Major, 118 BPM)
+setcpm(118 / 4);
+
+const cutoffHz = param('cutoff', 1800, 600, 4400);
+const momentumGain = param('momentum', 0.16, 0, 0.45);
+const hurryGain = param('hurry', 0, 0, 0.4);
+const spaceAmt = param('space', 0.22, 0.08, 0.55);
+
+// Layer 1 (Calm Crowd): Bouncy woodblock & brushed percussion
+drums: stack(
+  s('bd ~ ~ ~ bd ~ ~ ~').gain(0.42),
+  s('~ ~ sd ~ ~ ~ sd ~').room(0.18).gain(0.26),
+  s('hh*8').hpf(7500).gain('[.14 .06]*4')
+).orbit(0);
+
+// Plucky storybook upright bass
+bass: note('<[c2 ~ g2 ~] [a1 ~ e2 ~] [f1 ~ c2 ~] [g1 ~ d2 ~]>')
+  .s('triangle')
+  .orbit(0)
+  .lpf(900)
+  .attack(0.006)
+  .decay(0.18)
+  .sustain(0.15)
+  .release(0.12)
+  .gain(0.42);
+
+// Warm marimba-like accompaniment chords
+chords: note('<[c4,e4,g4] [a3,c4,e4] [f3,a3,c4] [g3,b3,d4]>')
+  .struct('~ x ~ x ~ x ~ ~')
+  .s('sine')
+  .fm(1.2)
+  .orbit(0)
+  .lpf(cutoffHz)
+  .room(spaceAmt)
+  .attack(0.005)
+  .decay(0.16)
+  .sustain(0.06)
+  .release(0.14)
+  .gain(0.24);
+
+// Layer 2 (Momentum): Curious pizzicato arpeggio rising with streak & stage
+momentum: n('0 2 4 7 4 2 5 4')
+  .scale('C5:major')
+  .s('triangle')
+  .orbit(1)
+  .lpf(cutoffHz)
+  .room(spaceAmt)
+  .attack(0.004)
+  .decay(0.1)
+  .sustain(0.05)
+  .release(0.08)
+  .gain(momentumGain);
+
+// Layer 3 (Hurry / Frenzy): Bright glockenspiel flourish when timer < 15s or Double Ink active
+hurry: n('<[7 9 11 12] [11 9 7 4]>*2')
+  .scale('C5:major')
+  .s('sine')
+  .fm(2.1)
+  .orbit(1)
+  .lpf(3600)
+  .room(0.32)
+  .attack(0.003)
+  .decay(0.08)
+  .sustain(0.04)
+  .release(0.1)
+  .gain(hurryGain);

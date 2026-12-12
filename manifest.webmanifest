@@ -1,0 +1,14 @@
+{
+  "name": "Where's Wordo",
+  "short_name": "Wordo",
+  "description": "Spot the real English words hidden in a bustling, moving word cloud of gobbledygook and tricky misspellings.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1d2238",
+  "theme_color": "#1d2238",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

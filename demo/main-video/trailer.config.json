@@ -1,0 +1,59 @@
+{
+  "projectName": "Where's Wordo",
+  "tagline": "Scan a bustling, storybook-style word cloud to spot real English words hidden among gobbledygook and sneaky misspellings before they drift, collide, and fade away.",
+  "repoUrl": "games.cognotik.com/games/wheres-wordy/",
+  "outputPath": "../demo.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "theme": {
+    "canvas": "#0c1c39",
+    "surface": "#202949",
+    "brand": "#51a5ff",
+    "accent": "#df8c1c",
+    "text": "#dfebff",
+    "textMuted": "#b1bfd5"
+  },
+  "intro": {
+    "durationSec": 3.6,
+    "eyebrow": "Cognotik Games",
+    "title": "Where's Wordo",
+    "subtitle": "Spot real words amid gobbledygook, misspellings, and colliding tiles.",
+    "badges": ["6 Escalating Stages", "Red-Pen Synergy & Powerups", "Classic Static Page"]
+  },
+  "outro": {
+    "durationSec": 3.8,
+    "heading": "Play Where's Wordo",
+    "subtitle": "Play free in your browser — zero installs, open source on GitHub.",
+    "url": "games.cognotik.com/games/wheres-wordy/",
+    "cta": "Play Now"
+  },
+  "defaults": {
+    "trimMode": "gameplay",
+    "maxDurationSec": 13,
+    "playbackRate": 1.0,
+    "hasAudio": true,
+    "showChapterBanner": true,
+    "chapterBannerDurationSec": 3.0,
+    "showCallouts": true,
+    "maxCalloutsPerClip": 2
+  },
+  "clips": [
+    {
+      "slug": "01-spotting-valid-words",
+      "label": "Spotting Valid Words"
+    },
+    {
+      "slug": "02-synergy-and-powerups",
+      "label": "Collisions, Red-Pen Synergy & Powerups"
+    },
+    {
+      "slug": "03-modes-and-classic-page",
+      "label": "Misspellings & Classic Static Page"
+    },
+    {
+      "slug": "04-themes-and-adaptive-audio",
+      "label": "Storybook Themes & Adaptive Soundtrack"
+    }
+  ]
+}
