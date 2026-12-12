@@ -213,7 +213,7 @@ export class MultiplayerRoomModel {
       content: this.settings.content === 'math' ? 'math' : 'words',
       classic: isCommunal,
       stage: isCommunal ? 1 : Number(this.settings.stage) || 4,
-      diff: this.settings.diff || 'normal',
+      diff: this.settings.diff || 'grade-10',
       seed: `${this.seed}-R${this.roundId}`,
     };
     if (this.settings.customParams) {

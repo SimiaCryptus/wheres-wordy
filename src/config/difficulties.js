@@ -1,6 +1,15 @@
 /**
- * Difficulty presets + comprehensive Custom difficulty schema & sanitizer.
+ * Difficulty presets (standardized 11-level Cognotik scale) + comprehensive
+ * Custom difficulty schema & sanitizer.
  */
+
+import {
+  DEFAULT_DIFFICULTY,
+  DIFFICULTY_CALIBRATION,
+  DIFFICULTY_LEVELS,
+  getDifficultyConfig,
+  normalizeDifficulty,
+} from '../difficultyConfig.js';
 
 export const CUSTOM_BOUNDS = {
   populationScale: { min: 0.5, max: 1.8, step: 0.1, default: 1.0 },
@@ -67,78 +76,47 @@ export function formatCustomSummary(raw) {
   return `${pct}% true · ${life}s fade · ${COMPLEXITY_LABELS[c.complexity]} · ${c.populationScale.toFixed(1)}× crowd · -${c.falsePenalty} penalty`;
 }
 
-export const DIFFICULTIES = {
-  easy: {
-    id: 'easy',
-    label: 'Easy',
-    summary: 'Gobbledygook decoys · 7.5s fade · -75 penalty',
-    lifetimeMs: 7500,
-    falsePenalty: 75,
-    speedMult: 0.72,
-    populationScale: 0.82,
-    validRatio: 0.36,
-    decoyShift: -1,
-    classicValidCount: 10,
-    classicDecoyCount: 34,
-  },
-  normal: {
-    id: 'normal',
-    label: 'Normal',
-    summary: 'Mixed pseudo-words & typos · 5.5s fade · -125 penalty',
-    lifetimeMs: 5500,
-    falsePenalty: 125,
-    speedMult: 1.0,
-    populationScale: 1.0,
-    validRatio: 0.32,
-    decoyShift: 0,
-    classicValidCount: 12,
-    classicDecoyCount: 48,
-  },
-  hard: {
-    id: 'hard',
-    label: 'Hard',
-    summary: 'Common misspellings · 4.4s fade · -175 penalty',
-    lifetimeMs: 4400,
-    falsePenalty: 175,
-    speedMult: 1.25,
-    populationScale: 1.15,
-    validRatio: 0.28,
-    decoyShift: 1,
-    classicValidCount: 15,
-    classicDecoyCount: 60,
-  },
-  expert: {
-    id: 'expert',
-    label: 'Expert',
-    summary: 'Subtle typos · 3.6s fade · -250 penalty · fast physics',
-    lifetimeMs: 3600,
-    falsePenalty: 250,
-    speedMult: 1.48,
-    populationScale: 1.25,
-    validRatio: 0.25,
-    decoyShift: 2,
-    classicValidCount: 18,
-    classicDecoyCount: 72,
-  },
-  custom: {
-    id: 'custom',
-    label: 'Custom',
-    summary: formatCustomSummary(DEFAULT_CUSTOM_PARAMS),
-    lifetimeMs: DEFAULT_CUSTOM_PARAMS.lifetimeMs,
-    falsePenalty: DEFAULT_CUSTOM_PARAMS.falsePenalty,
-    speedMult: DEFAULT_CUSTOM_PARAMS.speedMult,
-    populationScale: DEFAULT_CUSTOM_PARAMS.populationScale,
-    validRatio: DEFAULT_CUSTOM_PARAMS.validRatio,
-    decoyShift: 0,
-    classicValidCount: DEFAULT_CUSTOM_PARAMS.quota,
-    classicDecoyCount: Math.round(
-      DEFAULT_CUSTOM_PARAMS.quota *
-        ((1 - DEFAULT_CUSTOM_PARAMS.validRatio) / DEFAULT_CUSTOM_PARAMS.validRatio)
-    ),
-  },
+const CUSTOM_DIFFICULTY = {
+  id: 'custom',
+  label: 'Custom',
+  shortLabel: 'Custom',
+  summary: formatCustomSummary(DEFAULT_CUSTOM_PARAMS),
+  lifetimeMs: DEFAULT_CUSTOM_PARAMS.lifetimeMs,
+  falsePenalty: DEFAULT_CUSTOM_PARAMS.falsePenalty,
+  speedMult: DEFAULT_CUSTOM_PARAMS.speedMult,
+  populationScale: DEFAULT_CUSTOM_PARAMS.populationScale,
+  validRatio: DEFAULT_CUSTOM_PARAMS.validRatio,
+  timerScale: 1.0,
+  decoyShift: 0,
+  maxWordTier: DEFAULT_CUSTOM_PARAMS.complexity,
+  maxWordLength: null,
+  maxMathTier: DEFAULT_CUSTOM_PARAMS.complexity,
+  tierBoost: 0,
+  maxHearts: 5,
+  classicValidCount: DEFAULT_CUSTOM_PARAMS.quota,
+  classicDecoyCount: Math.round(
+    DEFAULT_CUSTOM_PARAMS.quota *
+      ((1 - DEFAULT_CUSTOM_PARAMS.validRatio) / DEFAULT_CUSTOM_PARAMS.validRatio)
+  ),
 };
 
-export const DIFFICULTY_ORDER = ['easy', 'normal', 'hard', 'expert', 'custom'];
+export const DIFFICULTIES = {
+  ...DIFFICULTY_CALIBRATION,
+  custom: CUSTOM_DIFFICULTY,
+};
+
+export const DIFFICULTY_ORDER = [...DIFFICULTY_LEVELS.map((l) => l.id), 'custom'];
+
+/**
+ * Normalize a difficulty ID while preserving `'custom'`.
+ * @param {string} [raw]
+ */
+export function normalizeGameDifficulty(raw) {
+  if (typeof raw === 'string' && raw.trim().toLowerCase() === 'custom') {
+    return 'custom';
+  }
+  return normalizeDifficulty(raw || DEFAULT_DIFFICULTY);
+}
 
 /**
  * Resolve effective difficulty parameters (applying customParams when id === 'custom').
@@ -146,7 +124,8 @@ export const DIFFICULTY_ORDER = ['easy', 'normal', 'hard', 'expert', 'custom'];
  * @param {Partial<typeof DEFAULT_CUSTOM_PARAMS>} [customParams]
  */
 export function getDifficulty(id, customParams) {
-  if (id === 'custom') {
+  const normId = normalizeGameDifficulty(id);
+  if (normId === 'custom') {
     const c = sanitizeCustomParams(customParams);
     const totalClassic = Math.max(18, Math.round(54 * c.populationScale));
     const classicValidCount = Math.max(
@@ -157,13 +136,20 @@ export function getDifficulty(id, customParams) {
     return {
       id: 'custom',
       label: 'Custom',
+      shortLabel: 'Custom',
       summary: formatCustomSummary(c),
       lifetimeMs: c.lifetimeMs,
       falsePenalty: c.falsePenalty,
       speedMult: c.speedMult,
       populationScale: c.populationScale,
       validRatio: c.validRatio,
+      timerScale: 1.0,
       decoyShift: 0,
+      maxWordTier: c.complexity,
+      maxWordLength: null,
+      maxMathTier: c.complexity,
+      tierBoost: 0,
+      maxHearts: 5,
       complexity: c.complexity,
       quota: c.quota,
       durationSec: c.durationSec,
@@ -172,5 +158,5 @@ export function getDifficulty(id, customParams) {
       classicDecoyCount,
     };
   }
-  return DIFFICULTIES[id] || DIFFICULTIES.normal;
+  return getDifficultyConfig(normId);
 }

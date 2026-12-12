@@ -199,14 +199,10 @@
         </div>
 
         <div class="control-group">
-          <span class="group-label">Difficulty</span>
-          <div class="segmented" role="group" aria-label="Difficulty level">
-            <button type="button" class="seg-btn" data-diff="easy">Easy</button>
-            <button type="button" class="seg-btn active" data-diff="normal">Normal</button>
-            <button type="button" class="seg-btn" data-diff="hard">Hard</button>
-            <button type="button" class="seg-btn" data-diff="expert">Expert</button>
-            <button type="button" class="seg-btn" data-diff="custom">Custom</button>
-          </div>
+          <label class="group-label" for="welcome-diff">Difficulty</label>
+          <select id="welcome-diff" class="diff-select" aria-label="Difficulty level">
+            <option value="grade-10" selected>Grade 10 (Normal)</option>
+          </select>
           <p class="hint-text" id="diff-summary">
             Mixed pseudo-words &amp; typos · 5.5s fade · -125 penalty
           </p>
@@ -296,11 +292,7 @@
             <label class="field-row">
               <span>Difficulty</span>
               <select id="set-diff">
-                <option value="easy">Easy</option>
-                <option value="normal">Normal</option>
-                <option value="hard">Hard</option>
-                <option value="expert">Expert</option>
-                <option value="custom">Custom</option>
+                <option value="grade-10" selected>Grade 10 (Normal)</option>
               </select>
             </label>
             <div class="custom-diff-panel" id="custom-diff-panel" hidden>

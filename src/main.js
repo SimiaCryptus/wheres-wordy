@@ -3,12 +3,14 @@ import { AudioManager } from './audio/audioManager.js';
 import { createThemeSync } from './color/themeSync.js';
 import {
   DEFAULT_CUSTOM_PARAMS,
-  DIFFICULTIES,
   formatCustomSummary,
   getDifficulty,
+  normalizeGameDifficulty,
   sanitizeCustomParams,
 } from './config/difficulties.js';
 import { getStage, STAGES } from './config/stages.js';
+import { getDifficultyConfig } from './difficultyConfig.js';
+import { createDifficultySync, DEFAULT_DIFFICULTY } from './difficultySync.js';
 import { GameState } from './engine/gameState.js';
 import { POWERUP_DEFS } from './engine/powerups.js';
 import { createMultiplayerAdapter } from './multiplayer.js';
@@ -34,7 +36,6 @@ const THEME_LABELS = {
 
 const MODES = new Set(['campaign', 'endless', 'daily']);
 const CONTENTS = new Set(['words', 'math']);
-const DIFFS = new Set(['easy', 'normal', 'hard', 'expert', 'custom']);
 const TIER_NAMES = { 1: 'Simple', 2: 'Standard', 3: 'Tricky', 4: 'Master' };
 
 const urlSettings = createUrlSettings({
@@ -52,9 +53,9 @@ const urlSettings = createUrlSettings({
       parse: (v) => v === '1' || v === 'true',
       serialize: (v) => (v ? '1' : null),
     },
-    diff: {
-      default: 'normal',
-      parse: (v) => (DIFFS.has(v) ? v : 'normal'),
+    difficulty: {
+      default: DEFAULT_DIFFICULTY,
+      parse: (v) => normalizeGameDifficulty(v),
     },
     stage: {
       default: 1,
@@ -232,11 +233,15 @@ async function boot() {
   const exclusionSet = buildExclusionSet(dictText);
   const decoyGen = new DecoyGenerator(exclusionSet);
 
-  // Initial config from URL (falling back to prefs)
+  // Initial config from URL (falling back to prefs + site-wide difficulty sync)
+  const rawSearchParams = new URLSearchParams(window.location.search);
+  const rawUrlDiff = rawSearchParams.get('difficulty') || rawSearchParams.get('diff');
+  const urlRequestedCustom =
+    typeof rawUrlDiff === 'string' && rawUrlDiff.trim().toLowerCase() === 'custom';
   const urlCfg = urlSettings.read();
-  const hasUrlParams = urlSettings.hasAny();
+  const hasUrlParams = urlSettings.hasAny() || Boolean(rawUrlDiff);
   const initialCustom = sanitizeCustomParams(
-    hasUrlParams && urlCfg.diff === 'custom'
+    urlRequestedCustom
       ? {
           populationScale: urlCfg.cPop,
           quota: urlCfg.cQuota,
@@ -255,7 +260,7 @@ async function boot() {
     mode: hasUrlParams ? urlCfg.mode : prefs.lastMode || 'campaign',
     content: hasUrlParams ? urlCfg.content : prefs.lastContent || 'words',
     classic: hasUrlParams ? urlCfg.classic : Boolean(prefs.lastClassic),
-    diff: hasUrlParams ? urlCfg.diff : prefs.lastDiff || 'normal',
+    diff: urlRequestedCustom ? 'custom' : DEFAULT_DIFFICULTY,
     customParams: initialCustom,
     stage: urlCfg.stage || 1,
     seed: urlCfg.seed || '',
@@ -469,7 +474,7 @@ async function boot() {
       mode: activeConfig.mode,
       content: activeConfig.content,
       classic: activeConfig.classic,
-      diff: activeConfig.diff,
+      difficulty: activeConfig.diff,
       stage: activeConfig.stage,
       seed: activeConfig.seed,
       cPop: isCustom ? c.populationScale : DEFAULT_CUSTOM_PARAMS.populationScale,
@@ -805,16 +810,70 @@ async function boot() {
     document.querySelectorAll('[data-mode]').forEach((b) => {
       b.classList.toggle('active', b.dataset.mode === activeConfig.mode);
     });
-    document.querySelectorAll('[data-diff]').forEach((b) => {
-      b.classList.toggle('active', b.dataset.diff === activeConfig.diff);
-    });
+    const welcomeDiffEl = document.getElementById('welcome-diff');
+    if (welcomeDiffEl && welcomeDiffEl.value !== activeConfig.diff) {
+      welcomeDiffEl.value = activeConfig.diff;
+    }
+    const setDiffEl = document.getElementById('set-diff');
+    if (setDiffEl && setDiffEl.value !== activeConfig.diff) {
+      setDiffEl.value = activeConfig.diff;
+    }
     document.getElementById('diff-summary').textContent =
       activeConfig.diff === 'custom'
         ? formatCustomSummary(activeConfig.customParams)
-        : DIFFICULTIES[activeConfig.diff].summary;
+        : getDifficulty(activeConfig.diff, activeConfig.customParams).summary;
     const custBtn = document.getElementById('btn-welcome-customize');
     if (custBtn) custBtn.hidden = activeConfig.diff !== 'custom';
   }
+
+  function populateDifficultySelect(selectEl, syncApi) {
+    if (!selectEl) return;
+    syncApi.populateSelect(selectEl);
+    const customGroup = document.createElement('optgroup');
+    customGroup.label = 'Custom';
+    const customOpt = document.createElement('option');
+    customOpt.value = 'custom';
+    customOpt.textContent = 'Custom…';
+    customGroup.appendChild(customOpt);
+    selectEl.appendChild(customGroup);
+    selectEl.value = activeConfig.diff;
+  }
+
+  let difficultySyncReady = false;
+  const difficultySync = createDifficultySync({
+    onApply(info, { source }) {
+      if (source === 'boot' || source === 'url') {
+        if (!urlRequestedCustom) {
+          activeConfig.diff = info.id;
+        }
+        return;
+      }
+      activeConfig.diff = info.id;
+      if (difficultySyncReady) {
+        urlSettings.write({ difficulty: info.id });
+        prefs = savePrefs({ lastDiff: info.id });
+        document.getElementById('custom-diff-panel').hidden = true;
+        syncWelcomeControls();
+        if (source === 'bar' || source === 'storage') {
+          if (state.status === 'playing' || state.status === 'paused') {
+            const cfg = getDifficultyConfig(info.id);
+            state.diffId = info.id;
+            state.scoring.falsePenalty = cfg.falsePenalty;
+            showStageBanner(
+              state.classic
+                ? `Difficulty: ${info.label} (applies next round)`
+                : `Difficulty: ${info.label}`,
+              2000
+            );
+          }
+        }
+      }
+    },
+  });
+  difficultySyncReady = true;
+
+  populateDifficultySelect(document.getElementById('welcome-diff'), difficultySync);
+  populateDifficultySelect(document.getElementById('set-diff'), difficultySync);
 
   // Bind DOM buttons
   document.querySelectorAll('[data-content]').forEach((btn) => {
@@ -835,11 +894,15 @@ async function boot() {
       syncWelcomeControls();
     });
   });
-  document.querySelectorAll('[data-diff]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      activeConfig.diff = btn.dataset.diff;
+  document.getElementById('welcome-diff').addEventListener('change', (e) => {
+    const nextDiff = normalizeGameDifficulty(e.target.value);
+    if (nextDiff === 'custom') {
+      activeConfig.diff = 'custom';
+      urlSettings.write({ difficulty: 'custom' });
       syncWelcomeControls();
-    });
+    } else {
+      difficultySync.set(nextDiff);
+    }
   });
 
   document.getElementById('btn-play').addEventListener('click', () => {
@@ -855,7 +918,14 @@ async function boot() {
   });
 
   document.getElementById('set-diff').addEventListener('change', (e) => {
-    document.getElementById('custom-diff-panel').hidden = e.target.value !== 'custom';
+    const nextDiff = normalizeGameDifficulty(e.target.value);
+    document.getElementById('custom-diff-panel').hidden = nextDiff !== 'custom';
+    if (nextDiff !== 'custom') {
+      difficultySync.set(nextDiff);
+    } else {
+      activeConfig.diff = 'custom';
+      syncWelcomeControls();
+    }
   });
 
   [
@@ -929,12 +999,16 @@ async function boot() {
       reducedMotion: document.getElementById('set-reduced-motion').checked,
     });
     particles.reducedMotion = isReducedMotion();
+    const chosenDiff = normalizeGameDifficulty(document.getElementById('set-diff').value);
+    if (chosenDiff !== 'custom') {
+      difficultySync.set(chosenDiff);
+    }
     startNewRound({
       content: document.getElementById('set-content').value === 'math' ? 'math' : 'words',
       classic: document.getElementById('set-classic').checked,
       mode: document.getElementById('set-mode').value,
       stage: Number(document.getElementById('set-stage').value) || 1,
-      diff: document.getElementById('set-diff').value,
+      diff: chosenDiff,
       customParams: readCustomSliders(),
       seed: document.getElementById('set-seed').value.trim(),
     });
@@ -947,11 +1021,12 @@ async function boot() {
       mode: 'campaign',
       content: 'words',
       classic: false,
-      diff: 'normal',
+      diff: DEFAULT_DIFFICULTY,
       customParams: { ...DEFAULT_CUSTOM_PARAMS },
       stage: 1,
       seed: '',
     });
+    difficultySync.set(DEFAULT_DIFFICULTY);
     populateSettingsModal();
     syncWelcomeControls();
   });
@@ -992,7 +1067,7 @@ async function boot() {
       mode: state.mode,
       content: state.content,
       classic: state.classic,
-      diff: state.diffId,
+      difficulty: state.diffId,
       stage: state.stageNum,
       seed: state.seed,
     });
@@ -1105,7 +1180,7 @@ async function boot() {
   });
 
   // Expose lightweight debug hook for E2E verification
-  window.__WHERES_WORDO__ = { state, startNewRound, getStage, mp };
+  window.__WHERES_WORDO__ = { state, startNewRound, getStage, mp, difficultySync };
 
   syncWelcomeControls();
   const hasRoomParam =

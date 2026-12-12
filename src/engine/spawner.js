@@ -135,27 +135,30 @@ export class WordSpawner {
     const isMath = opts.content === 'math';
     let text = opts.forcedText || null;
     if (!text) {
+      const boost = diff.tierBoost || 0;
       if (isMath) {
+        const maxCap = diff.maxMathTier ?? 4;
+        const minTier = Math.min(maxCap, Math.max(1, stage.validTiers[0] + boost));
+        const maxTier = Math.min(maxCap, Math.max(minTier, stage.validTiers[1] + boost));
         for (let i = 0; i < 20; i++) {
-          const cand = this.mathGenerator.generateValid(
-            this.rng,
-            stage.validTiers[0],
-            stage.validTiers[1]
-          ).text;
+          const cand = this.mathGenerator.generateValid(this.rng, minTier, maxTier).text;
           if (!activeTexts.has(cand)) {
             text = cand;
             break;
           }
         }
         if (!text) {
-          text = this.mathGenerator.generateValid(
-            this.rng,
-            stage.validTiers[0],
-            stage.validTiers[1]
-          ).text;
+          text = this.mathGenerator.generateValid(this.rng, minTier, maxTier).text;
         }
       } else {
-        const pool = getValidPool(stage.validTiers[0], stage.validTiers[1]);
+        const maxCap = diff.maxWordTier ?? 4;
+        const minTier = Math.min(maxCap, Math.max(1, stage.validTiers[0] + boost));
+        const maxTier = Math.min(maxCap, Math.max(minTier, stage.validTiers[1] + boost));
+        const rawPool = getValidPool(minTier, maxTier);
+        const filtered = diff.maxWordLength
+          ? rawPool.filter((w) => w.length <= diff.maxWordLength)
+          : rawPool;
+        const pool = filtered.length > 0 ? filtered : rawPool;
         for (let i = 0; i < 30; i++) {
           const candidate = this._pick(pool);
           if (!activeTexts.has(candidate)) {
@@ -194,7 +197,8 @@ export class WordSpawner {
 
     if (!decoy) {
       if (isMath) {
-        const effTier = Math.max(1, Math.min(4, stage.validTiers[1] + (diff.decoyShift || 0)));
+        const maxCap = diff.maxMathTier ?? 4;
+        const effTier = Math.max(1, Math.min(maxCap, stage.validTiers[1] + (diff.decoyShift || 0)));
         for (let i = 0; i < 20; i++) {
           const cand = this.mathGenerator.generateFalse(this.rng, effTier);
           if (!activeTexts.has(cand.text)) {
@@ -241,7 +245,8 @@ export class WordSpawner {
     const isMath = opts.content === 'math';
     let pair = null;
     if (isMath) {
-      const effTier = Math.max(1, Math.min(4, stage.validTiers[1] + (diff.decoyShift || 0)));
+      const maxCap = diff.maxMathTier ?? 4;
+      const effTier = Math.max(1, Math.min(maxCap, stage.validTiers[1] + (diff.decoyShift || 0)));
       pair = this.mathGenerator.generateTwinContrast(this.rng, effTier);
     } else {
       for (let i = 0; i < 15; i++) {
@@ -279,8 +284,8 @@ export class WordSpawner {
     const words = [];
     const compact = bounds.right - bounds.left < 560;
     const scale = compact ? 0.72 : 1;
-    const validCount = Math.max(6, Math.round(diff.classicValidCount * scale));
-    const decoyCount = Math.max(18, Math.round(diff.classicDecoyCount * scale));
+    const validCount = Math.max(5, Math.round(diff.classicValidCount * scale));
+    const decoyCount = Math.max(12, Math.round(diff.classicDecoyCount * scale));
 
     for (let i = 0; i < validCount; i++) {
       const w = this.spawnValid(words, bounds, stage, diff, {

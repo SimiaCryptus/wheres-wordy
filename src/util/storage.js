@@ -11,7 +11,7 @@ const DEFAULT_PREFS = {
   reducedMotion: false,
   lastMode: 'campaign',
   lastContent: 'words',
-  lastDiff: 'normal',
+  lastDiff: 'grade-10',
   lastClassic: false,
   customParams: null,
 };

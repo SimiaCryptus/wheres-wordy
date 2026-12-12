@@ -1,8 +1,10 @@
 import {
   DEFAULT_CUSTOM_PARAMS,
   getDifficulty,
+  normalizeGameDifficulty,
   sanitizeCustomParams,
 } from '../config/difficulties.js';
+import { DEFAULT_DIFFICULTY } from '../difficultySync.js';
 import { getStage, STAGES } from '../config/stages.js';
 import { hitTestWord, stepPhysics } from './physics.js';
 import { PowerupManager } from './powerups.js';
@@ -27,7 +29,7 @@ export class GameState {
     this.mode = 'campaign'; // 'campaign' | 'endless' | 'daily'
     this.content = 'words'; // 'words' | 'math'
     this.classic = false;
-    this.diffId = 'normal';
+    this.diffId = DEFAULT_DIFFICULTY;
     this.customParams = { ...DEFAULT_CUSTOM_PARAMS };
     this.stageNum = 1;
     this.seed = 'WORDO';
@@ -63,7 +65,7 @@ export class GameState {
     this.content =
       opts.content === 'math' ? 'math' : opts.content === 'words' ? 'words' : this.content;
     this.classic = opts.classic !== undefined ? Boolean(opts.classic) : this.classic;
-    this.diffId = opts.diff || this.diffId;
+    this.diffId = opts.diff ? normalizeGameDifficulty(opts.diff) : this.diffId;
     if (opts.customParams) {
       this.customParams = sanitizeCustomParams(opts.customParams);
     }
@@ -91,6 +93,7 @@ export class GameState {
     this.words = [];
     this.elapsedMs = 0;
     this.wave = 1;
+    this.maxHearts = diff.maxHearts ?? 5;
     this.hearts = this.maxHearts;
     this.spawnTimerMs = 0;
     this.wordoCooldownMs = 22000;
@@ -106,7 +109,9 @@ export class GameState {
       this.timeLeftMs = Infinity;
     } else {
       this.quota = this.mode === 'endless' ? Infinity : stage.quota;
-      this.timeLeftMs = this.mode === 'endless' ? Infinity : stage.durationSec * 1000;
+      const timerScale = diff.timerScale ?? 1.0;
+      this.timeLeftMs =
+        this.mode === 'endless' ? Infinity : Math.round(stage.durationSec * timerScale * 1000);
       this._seedInitialCrowd();
     }
 
