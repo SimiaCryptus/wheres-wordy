@@ -3,8 +3,8 @@
   "slug": "03-modes-and-classic-page",
   "title": "Episode 3 — Misspellings & Classic Static Page",
   "projectName": "Where's Wordo",
-  "generatedAt": "2026-12-11T18:03:21.290Z",
-  "clockOriginEpochMs": 1797012133220,
+  "generatedAt": "2026-12-17T06:19:49.233Z",
+  "clockOriginEpochMs": 1797488321555,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 62360,
-    "rawVideoDurationMs": 61840
+    "durationMs": 62560,
+    "rawVideoDurationMs": 62040
   },
   "segments": {
     "introSplash": {
       "startMs": 2,
-      "endMs": 2466,
-      "durationMs": 2464,
+      "endMs": 2513,
+      "durationMs": 2511,
       "label": "Misspellings & Classic Page"
     },
     "gameplay": {
-      "startMs": 2466,
-      "endMs": 57998,
-      "durationMs": 55532,
+      "startMs": 2513,
+      "endMs": 58201,
+      "durationMs": 55688,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 57998,
-      "endMs": 61862,
-      "durationMs": 3864,
+      "startMs": 58201,
+      "endMs": 62061,
+      "durationMs": 3860,
       "label": "Explore Where's Wordo"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Stage 5 misspelling correction feedback, Classic Static Page mode, and victory review",
         "status": "passed",
         "startMs": 0,
-        "endMs": 61863,
-        "durationMs": 61904
+        "endMs": 62063,
+        "durationMs": 62126
       }
     ]
   },
@@ -50,16 +50,16 @@
       "kind": "splash_intro",
       "label": "Misspellings & Classic Page",
       "startMs": 2,
-      "endMs": 2466,
+      "endMs": 2513,
       "box": {
-        "x": 168.4,
-        "y": 316.7,
-        "width": 1103.2,
-        "height": 402.6,
-        "normX": 0.1169,
-        "normY": 0.3167,
-        "normWidth": 0.7661,
-        "normHeight": 0.4026
+        "x": 166.1,
+        "y": 311,
+        "width": 1107.8,
+        "height": 404.3,
+        "normX": 0.1154,
+        "normY": 0.311,
+        "normWidth": 0.7693,
+        "normHeight": 0.4043
       },
       "data": {
         "badge": "Episode 3",
@@ -73,13 +73,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2464
+      "durationMs": 2511
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2739,
-      "endMs": 14899,
+      "startMs": 2837,
+      "endMs": 14997,
       "durationMs": 12160,
       "data": {
         "cueIndex": 1,
@@ -92,26 +92,26 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 3773,
-      "endMs": 4149,
+      "startMs": 3888,
+      "endMs": 4270,
       "point": {
-        "x": 745.7,
-        "y": 619.6,
-        "normX": 0.5178,
-        "normY": 0.6196
+        "x": 844,
+        "y": 582.1,
+        "normX": 0.5861,
+        "normY": 0.5821
       },
       "data": {
         "button": "left",
-        "glideStartMs": 3358
+        "glideStartMs": 3463
       },
       "id": 3,
-      "durationMs": 376
+      "durationMs": 382
     },
     {
       "kind": "screenshot",
       "label": "01-proofreaders-rush",
-      "startMs": 15367,
-      "endMs": 15659,
+      "startMs": 15475,
+      "endMs": 15773,
       "data": {
         "slug": "01-proofreaders-rush",
         "narrative": "Stage 5 (Proofreader's Rush) displaying an instant misspelling correction tag after a decoy click.",
@@ -119,13 +119,13 @@
         "index": 1
       },
       "id": 4,
-      "durationMs": 292
+      "durationMs": 298
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 15659,
-      "endMs": 26619,
+      "startMs": 15773,
+      "endMs": 26733,
       "durationMs": 10960,
       "data": {
         "cueIndex": 2,
@@ -138,8 +138,8 @@
     {
       "kind": "screenshot",
       "label": "02-classic-static-page",
-      "startMs": 27102,
-      "endMs": 27354,
+      "startMs": 27210,
+      "endMs": 27524,
       "data": {
         "slug": "02-classic-static-page",
         "narrative": "Classic Static Page mode (?classic=1) with the CLASSIC HUD badge, non-fading crowd, and hidden striped Wordo.",
@@ -147,13 +147,13 @@
         "index": 2
       },
       "id": 6,
-      "durationMs": 252
+      "durationMs": 314
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 27355,
-      "endMs": 36235,
+      "startMs": 27524,
+      "endMs": 36404,
       "durationMs": 8880,
       "data": {
         "cueIndex": 3,
@@ -166,44 +166,44 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 27790,
-      "endMs": 28175,
+      "startMs": 27948,
+      "endMs": 28286,
       "point": {
-        "x": 636.4,
-        "y": 498,
-        "normX": 0.442,
-        "normY": 0.498
+        "x": 1182.8,
+        "y": 502,
+        "normX": 0.8214,
+        "normY": 0.502
       },
       "data": {
         "button": "left",
-        "glideStartMs": 27384
+        "glideStartMs": 27543
       },
       "id": 8,
-      "durationMs": 385
+      "durationMs": 338
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 29041,
-      "endMs": 29372,
+      "startMs": 29151,
+      "endMs": 29486,
       "point": {
-        "x": 794.3,
-        "y": 378.7,
-        "normX": 0.5516,
-        "normY": 0.3787
+        "x": 1146.3,
+        "y": 800.2,
+        "normX": 0.7961,
+        "normY": 0.8002
       },
       "data": {
         "button": "left",
-        "glideStartMs": 28617
+        "glideStartMs": 28727
       },
       "id": 9,
-      "durationMs": 331
+      "durationMs": 335
     },
     {
       "kind": "screenshot",
       "label": "03-classic-progress",
-      "startMs": 36720,
-      "endMs": 37005,
+      "startMs": 36885,
+      "endMs": 37152,
       "data": {
         "slug": "03-classic-progress",
         "narrative": "Catching the striped Wordo bonus target and collecting valid words on the Classic Static Page.",
@@ -211,13 +211,13 @@
         "index": 3
       },
       "id": 10,
-      "durationMs": 285
+      "durationMs": 267
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 37005,
-      "endMs": 45805,
+      "startMs": 37152,
+      "endMs": 45952,
       "durationMs": 8800,
       "data": {
         "cueIndex": 4,
@@ -230,44 +230,44 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 37747,
-      "endMs": 38082,
+      "startMs": 37914,
+      "endMs": 38240,
       "point": {
-        "x": 1305.9,
-        "y": 133.3,
-        "normX": 0.9069,
-        "normY": 0.1333
+        "x": 1212.9,
+        "y": 264.2,
+        "normX": 0.8423,
+        "normY": 0.2642
       },
       "data": {
         "button": "left",
-        "glideStartMs": 37344
+        "glideStartMs": 37504
       },
       "id": 12,
-      "durationMs": 335
+      "durationMs": 326
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 38930,
-      "endMs": 39284,
+      "startMs": 39097,
+      "endMs": 39453,
       "point": {
-        "x": 545.2,
-        "y": 404.2,
-        "normX": 0.3786,
-        "normY": 0.4042
+        "x": 203.3,
+        "y": 107.5,
+        "normX": 0.1412,
+        "normY": 0.1075
       },
       "data": {
         "button": "left",
-        "glideStartMs": 38523
+        "glideStartMs": 38687
       },
       "id": 13,
-      "durationMs": 354
+      "durationMs": 356
     },
     {
       "kind": "screenshot",
       "label": "04-stage-clear-modal",
-      "startMs": 46272,
-      "endMs": 46654,
+      "startMs": 46419,
+      "endMs": 46844,
       "data": {
         "slug": "04-stage-clear-modal",
         "narrative": "Stage Clear victory modal displaying star rating, score vs. isolated Classic personal best, accuracy, and Share Setup.",
@@ -275,13 +275,13 @@
         "index": 4
       },
       "id": 14,
-      "durationMs": 382
+      "durationMs": 425
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 46654,
-      "endMs": 57534,
+      "startMs": 46844,
+      "endMs": 57724,
       "durationMs": 10880,
       "data": {
         "cueIndex": 5,
@@ -294,8 +294,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Where's Wordo",
-      "startMs": 57998,
-      "endMs": 61862,
+      "startMs": 58201,
+      "endMs": 62061,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -323,7 +323,7 @@
         }
       },
       "id": 16,
-      "durationMs": 3864
+      "durationMs": 3860
     }
   ]
 }

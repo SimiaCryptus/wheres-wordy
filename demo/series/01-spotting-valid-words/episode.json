@@ -3,7 +3,7 @@
   "slug": "01-spotting-valid-words",
   "title": "Episode 1 — Spotting Valid Words",
   "projectName": "Where's Wordo",
-  "generatedAt": "2026-12-11T18:01:05.180Z",
+  "generatedAt": "2026-12-17T06:17:33.899Z",
   "theme": "mainMenu",
   "stats": {
     "sectionsTotal": 1,
@@ -18,7 +18,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 69.08,
+    "durationSec": 69.12,
     "cueCount": 6
   },
   "timelineRelPath": "timeline.json",
@@ -58,7 +58,7 @@
           "alt": "Clean Pause modal showing active stage and difficulty with Resume, Restart, Settings, and Main Menu actions."
         }
       ],
-      "durationMs": 68702
+      "durationMs": 68760
     }
   ]
 }

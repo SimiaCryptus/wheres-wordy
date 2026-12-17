@@ -3,7 +3,7 @@
   "slug": "02-synergy-and-powerups",
   "title": "Episode 2 — Collisions, Red-Pen Synergy & Powerups",
   "projectName": "Where's Wordo",
-  "generatedAt": "2026-12-11T18:02:13.137Z",
+  "generatedAt": "2026-12-17T06:18:41.474Z",
   "theme": "mainMenu",
   "stats": {
     "sectionsTotal": 1,
@@ -18,7 +18,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 62.04,
+    "durationSec": 62.2,
     "cueCount": 5
   },
   "timelineRelPath": "timeline.json",
@@ -52,7 +52,7 @@
           "alt": "Decoy Purge sweeping away half the decoys to leave real words wide open."
         }
       ],
-      "durationMs": 61621
+      "durationMs": 61737
     }
   ]
 }
