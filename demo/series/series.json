@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "projectName": "Where's Wordo",
-  "generatedAt": "2026-12-17T06:20:56.147Z",
+  "generatedAt": "2026-12-17T15:01:51.212Z",
   "episodes": [
     {
       "slug": "01-spotting-valid-words",
       "title": "Episode 1 — Spotting Valid Words",
-      "duration": "69.1s",
-      "durationSec": 69.12,
+      "duration": "71.8s",
+      "durationSec": 71.76,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,
@@ -20,8 +20,8 @@
     {
       "slug": "02-synergy-and-powerups",
       "title": "Episode 2 — Collisions, Red-Pen Synergy & Powerups",
-      "duration": "62.2s",
-      "durationSec": 62.2,
+      "duration": "62.6s",
+      "durationSec": 62.64,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -34,8 +34,8 @@
     {
       "slug": "03-modes-and-classic-page",
       "title": "Episode 3 — Misspellings & Classic Static Page",
-      "duration": "62.6s",
-      "durationSec": 62.56,
+      "duration": "63.1s",
+      "durationSec": 63.12,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -48,8 +48,8 @@
     {
       "slug": "04-themes-and-adaptive-audio",
       "title": "Episode 4 — Themes & Adaptive Soundtrack",
-      "duration": "61.4s",
-      "durationSec": 61.36,
+      "duration": "69.0s",
+      "durationSec": 68.96,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,

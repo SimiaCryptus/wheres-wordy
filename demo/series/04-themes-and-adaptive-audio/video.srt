@@ -1,20 +1,20 @@
 1
-00:00:02,760 --> 00:00:13,160
+00:00:04,050 --> 00:00:14,450
 Where's Wordo ships with nine perceptual color palettes solved for crisp reading contrast — including all eight canonical Cognotik themes plus our signature Storybook palette.
 
 2
-00:00:13,620 --> 00:00:21,780
+00:00:14,944 --> 00:00:23,104
 Open Settings to switch into Storybook mode — warm illustrated-book cream paper paired with bold crimson and cobalt ink.
 
 3
-00:00:22,509 --> 00:00:32,749
+00:00:25,958 --> 00:00:36,198
 Every theme updates the live Canvas backdrop, word badges, and controls instantly without reloading — from ultraviolet Synthwave to warm Quest Log parchment.
 
 4
-00:00:36,547 --> 00:00:47,747
+00:00:43,121 --> 00:00:54,321
 Under the hood, a three-layer procedural Tartlet soundtrack reacts live to your stage, streak, and countdown timer. Open the Soundtrack Synth drawer to inspect or tweak the live music.
 
 5
-00:00:48,507 --> 00:00:56,507
+00:00:55,592 --> 00:01:03,592
 That wraps up our tour of Where's Wordo! Grab your magnifying glass, pick a theme, and see how many real words you can spot in the crowd.
 

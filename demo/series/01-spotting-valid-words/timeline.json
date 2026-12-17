@@ -3,8 +3,8 @@
   "slug": "01-spotting-valid-words",
   "title": "Episode 1 — Spotting Valid Words",
   "projectName": "Where's Wordo",
-  "generatedAt": "2026-12-17T06:17:33.897Z",
-  "clockOriginEpochMs": 1797488179209,
+  "generatedAt": "2026-12-17T14:57:30.344Z",
+  "clockOriginEpochMs": 1797519369301,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 69120,
-    "rawVideoDurationMs": 68600
+    "durationMs": 71760,
+    "rawVideoDurationMs": 71240
   },
   "segments": {
     "introSplash": {
-      "startMs": 11,
-      "endMs": 2542,
-      "durationMs": 2531,
+      "startMs": 29,
+      "endMs": 2734,
+      "durationMs": 2705,
       "label": "Spotting Valid Words"
     },
     "gameplay": {
-      "startMs": 2542,
-      "endMs": 64772,
-      "durationMs": 62230,
+      "startMs": 2734,
+      "endMs": 67266,
+      "durationMs": 64532,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 64772,
-      "endMs": 68653,
-      "durationMs": 3881,
+      "startMs": 67266,
+      "endMs": 71227,
+      "durationMs": 3961,
       "label": "Explore Where's Wordo"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 1: Welcome overlay, valid word streak, false-positive penalty, and pause",
         "status": "passed",
         "startMs": 0,
-        "endMs": 68656,
-        "durationMs": 68760
+        "endMs": 71229,
+        "durationMs": 71453
       }
     ]
   },
@@ -49,17 +49,17 @@
     {
       "kind": "splash_intro",
       "label": "Spotting Valid Words",
-      "startMs": 11,
-      "endMs": 2542,
+      "startMs": 29,
+      "endMs": 2734,
       "box": {
-        "x": 165.1,
-        "y": 308.5,
-        "width": 1109.7,
-        "height": 405,
-        "normX": 0.1147,
-        "normY": 0.3085,
-        "normWidth": 0.7706,
-        "normHeight": 0.405
+        "x": 162.9,
+        "y": 302.8,
+        "width": 1114.3,
+        "height": 406.7,
+        "normX": 0.1131,
+        "normY": 0.3028,
+        "normWidth": 0.7738,
+        "normHeight": 0.4067
       },
       "data": {
         "badge": "Episode 1",
@@ -73,13 +73,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2531
+      "durationMs": 2705
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2947,
-      "endMs": 12307,
+      "startMs": 3648,
+      "endMs": 13008,
       "durationMs": 9360,
       "data": {
         "cueIndex": 1,
@@ -92,8 +92,8 @@
     {
       "kind": "screenshot",
       "label": "01-welcome-screen",
-      "startMs": 12775,
-      "endMs": 13051,
+      "startMs": 13503,
+      "endMs": 13834,
       "data": {
         "slug": "01-welcome-screen",
         "narrative": "Where's Wordo welcome overlay with Signature/Classic ruleset toggle, mode selector, and difficulty presets.",
@@ -101,13 +101,13 @@
         "index": 1
       },
       "id": 3,
-      "durationMs": 276
+      "durationMs": 331
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 13051,
-      "endMs": 25051,
+      "startMs": 13835,
+      "endMs": 25835,
       "durationMs": 12000,
       "data": {
         "cueIndex": 2,
@@ -120,8 +120,8 @@
     {
       "kind": "click",
       "label": "btn-play",
-      "startMs": 14455,
-      "endMs": 15098,
+      "startMs": 16111,
+      "endMs": 17008,
       "point": {
         "x": 603,
         "y": 751.9,
@@ -146,16 +146,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 13051
+        "glideStartMs": 13835
       },
       "id": 5,
-      "durationMs": 643
+      "durationMs": 897
     },
     {
       "kind": "screenshot",
       "label": "02-quiet-page-crowd",
-      "startMs": 25519,
-      "endMs": 25771,
+      "startMs": 26332,
+      "endMs": 26686,
       "data": {
         "slug": "02-quiet-page-crowd",
         "narrative": "Stage 1 (The Quiet Page) live word cloud mixing everyday English words with gobbledygook decoys.",
@@ -163,13 +163,13 @@
         "index": 2
       },
       "id": 6,
-      "durationMs": 252
+      "durationMs": 354
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 25771,
-      "endMs": 35371,
+      "startMs": 26686,
+      "endMs": 36286,
       "durationMs": 9600,
       "data": {
         "cueIndex": 3,
@@ -182,62 +182,62 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 26195,
-      "endMs": 26535,
+      "startMs": 27280,
+      "endMs": 27650,
       "point": {
-        "x": 917.3,
-        "y": 538.7,
-        "normX": 0.637,
-        "normY": 0.5387
+        "x": 690,
+        "y": 227.5,
+        "normX": 0.4792,
+        "normY": 0.2275
       },
       "data": {
         "button": "left",
-        "glideStartMs": 25790
+        "glideStartMs": 26720
       },
       "id": 8,
-      "durationMs": 340
+      "durationMs": 370
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 27374,
-      "endMs": 27711,
+      "startMs": 28725,
+      "endMs": 29083,
       "point": {
-        "x": 563.4,
-        "y": 203.6,
-        "normX": 0.3912,
-        "normY": 0.2036
+        "x": 506.7,
+        "y": 176.9,
+        "normX": 0.3519,
+        "normY": 0.1769
       },
       "data": {
         "button": "left",
-        "glideStartMs": 26973
+        "glideStartMs": 28142
       },
       "id": 9,
-      "durationMs": 337
+      "durationMs": 358
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 28544,
-      "endMs": 28882,
+      "startMs": 30103,
+      "endMs": 30478,
       "point": {
-        "x": 644.2,
-        "y": 807,
-        "normX": 0.4474,
-        "normY": 0.807
+        "x": 159,
+        "y": 429.9,
+        "normX": 0.1104,
+        "normY": 0.4299
       },
       "data": {
         "button": "left",
-        "glideStartMs": 28150
+        "glideStartMs": 29540
       },
       "id": 10,
-      "durationMs": 338
+      "durationMs": 375
     },
     {
       "kind": "screenshot",
       "label": "03-valid-word-streak",
-      "startMs": 35855,
-      "endMs": 36109,
+      "startMs": 36791,
+      "endMs": 37183,
       "data": {
         "slug": "03-valid-word-streak",
         "narrative": "Ink-stamp bursts and rising score telemetry after collecting three consecutive valid words.",
@@ -245,13 +245,13 @@
         "index": 3
       },
       "id": 11,
-      "durationMs": 254
+      "durationMs": 392
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 36109,
-      "endMs": 43629,
+      "startMs": 37183,
+      "endMs": 44703,
       "durationMs": 7520,
       "data": {
         "cueIndex": 4,
@@ -264,26 +264,26 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 36525,
-      "endMs": 36855,
+      "startMs": 37747,
+      "endMs": 38114,
       "point": {
-        "x": 979.5,
-        "y": 744.8,
-        "normX": 0.6802,
-        "normY": 0.7448
+        "x": 432.4,
+        "y": 448,
+        "normX": 0.3003,
+        "normY": 0.448
       },
       "data": {
         "button": "left",
-        "glideStartMs": 36119
+        "glideStartMs": 37210
       },
       "id": 13,
-      "durationMs": 330
+      "durationMs": 367
     },
     {
       "kind": "screenshot",
       "label": "04-false-positive-penalty",
-      "startMs": 44099,
-      "endMs": 44352,
+      "startMs": 45192,
+      "endMs": 45559,
       "data": {
         "slug": "04-false-positive-penalty",
         "narrative": "Negative-point penalty popup and red wobble feedback after clicking a gobbledygook decoy.",
@@ -291,13 +291,13 @@
         "index": 4
       },
       "id": 14,
-      "durationMs": 253
+      "durationMs": 367
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 44352,
-      "endMs": 52912,
+      "startMs": 45559,
+      "endMs": 54119,
       "durationMs": 8560,
       "data": {
         "cueIndex": 5,
@@ -310,19 +310,19 @@
     {
       "kind": "key",
       "label": "Escape",
-      "startMs": 44352,
-      "endMs": 44653,
+      "startMs": 45559,
+      "endMs": 45895,
       "data": {
         "key": "Escape"
       },
       "id": 16,
-      "durationMs": 301
+      "durationMs": 336
     },
     {
       "kind": "screenshot",
       "label": "05-pause-overlay",
-      "startMs": 53380,
-      "endMs": 53691,
+      "startMs": 54597,
+      "endMs": 55201,
       "data": {
         "slug": "05-pause-overlay",
         "narrative": "Clean Pause modal showing active stage and difficulty with Resume, Restart, Settings, and Main Menu actions.",
@@ -330,13 +330,13 @@
         "index": 5
       },
       "id": 17,
-      "durationMs": 311
+      "durationMs": 604
     },
     {
       "kind": "click",
       "label": "btn-resume",
-      "startMs": 55121,
-      "endMs": 55648,
+      "startMs": 57475,
+      "endMs": 58108,
       "point": {
         "x": 720,
         "y": 461.5,
@@ -361,16 +361,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 53691
+        "glideStartMs": 55201
       },
       "id": 18,
-      "durationMs": 527
+      "durationMs": 633
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 55656,
-      "endMs": 64296,
+      "startMs": 58127,
+      "endMs": 66767,
       "durationMs": 8640,
       "data": {
         "cueIndex": 6,
@@ -383,17 +383,17 @@
     {
       "kind": "splash_outro",
       "label": "Explore Where's Wordo",
-      "startMs": 64772,
-      "endMs": 68653,
+      "startMs": 67266,
+      "endMs": 71227,
       "box": {
-        "x": 168.4,
-        "y": 276.8,
-        "width": 1103.2,
-        "height": 482.4,
-        "normX": 0.1169,
-        "normY": 0.2768,
-        "normWidth": 0.7661,
-        "normHeight": 0.4824
+        "x": 167.2,
+        "y": 273.7,
+        "width": 1105.6,
+        "height": 483.4,
+        "normX": 0.1161,
+        "normY": 0.2737,
+        "normWidth": 0.7678,
+        "normHeight": 0.4834
       },
       "data": {
         "heading": "Explore Where's Wordo",
@@ -401,18 +401,18 @@
         "installCmd": "./serve",
         "theme": "newGame",
         "qrBox": {
-          "x": 948.5,
-          "y": 378.6,
-          "width": 252.2,
-          "height": 278.8,
-          "normX": 0.6587,
-          "normY": 0.3786,
-          "normWidth": 0.1751,
-          "normHeight": 0.2788
+          "x": 949.9,
+          "y": 370.8,
+          "width": 253.6,
+          "height": 280.4,
+          "normX": 0.6596,
+          "normY": 0.3708,
+          "normWidth": 0.1761,
+          "normHeight": 0.2804
         }
       },
       "id": 20,
-      "durationMs": 3881
+      "durationMs": 3961
     }
   ]
 }

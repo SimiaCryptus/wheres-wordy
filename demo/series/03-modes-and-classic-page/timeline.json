@@ -3,8 +3,8 @@
   "slug": "03-modes-and-classic-page",
   "title": "Episode 3 — Misspellings & Classic Static Page",
   "projectName": "Where's Wordo",
-  "generatedAt": "2026-12-17T06:19:49.233Z",
-  "clockOriginEpochMs": 1797488321555,
+  "generatedAt": "2026-12-17T15:00:10.399Z",
+  "clockOriginEpochMs": 1797519519107,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 62560,
-    "rawVideoDurationMs": 62040
+    "durationMs": 63120,
+    "rawVideoDurationMs": 62600
   },
   "segments": {
     "introSplash": {
-      "startMs": 2,
+      "startMs": 3,
       "endMs": 2513,
-      "durationMs": 2511,
+      "durationMs": 2510,
       "label": "Misspellings & Classic Page"
     },
     "gameplay": {
       "startMs": 2513,
-      "endMs": 58201,
-      "durationMs": 55688,
+      "endMs": 58316,
+      "durationMs": 55803,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 58201,
-      "endMs": 62061,
-      "durationMs": 3860,
+      "startMs": 58316,
+      "endMs": 62445,
+      "durationMs": 4129,
       "label": "Explore Where's Wordo"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Stage 5 misspelling correction feedback, Classic Static Page mode, and victory review",
         "status": "passed",
         "startMs": 0,
-        "endMs": 62063,
-        "durationMs": 62126
+        "endMs": 62447,
+        "durationMs": 62524
       }
     ]
   },
@@ -49,17 +49,17 @@
     {
       "kind": "splash_intro",
       "label": "Misspellings & Classic Page",
-      "startMs": 2,
+      "startMs": 3,
       "endMs": 2513,
       "box": {
-        "x": 166.1,
-        "y": 311,
-        "width": 1107.8,
-        "height": 404.3,
-        "normX": 0.1154,
-        "normY": 0.311,
-        "normWidth": 0.7693,
-        "normHeight": 0.4043
+        "x": 165.1,
+        "y": 308.5,
+        "width": 1109.7,
+        "height": 405,
+        "normX": 0.1147,
+        "normY": 0.3085,
+        "normWidth": 0.7706,
+        "normHeight": 0.405
       },
       "data": {
         "badge": "Episode 3",
@@ -73,13 +73,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2511
+      "durationMs": 2510
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2837,
-      "endMs": 14997,
+      "startMs": 2878,
+      "endMs": 15038,
       "durationMs": 12160,
       "data": {
         "cueIndex": 1,
@@ -92,26 +92,26 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 3888,
-      "endMs": 4270,
+      "startMs": 3967,
+      "endMs": 4346,
       "point": {
-        "x": 844,
-        "y": 582.1,
-        "normX": 0.5861,
-        "normY": 0.5821
+        "x": 841.8,
+        "y": 583.1,
+        "normX": 0.5846,
+        "normY": 0.5831
       },
       "data": {
         "button": "left",
-        "glideStartMs": 3463
+        "glideStartMs": 3508
       },
       "id": 3,
-      "durationMs": 382
+      "durationMs": 379
     },
     {
       "kind": "screenshot",
       "label": "01-proofreaders-rush",
-      "startMs": 15475,
-      "endMs": 15773,
+      "startMs": 15524,
+      "endMs": 15829,
       "data": {
         "slug": "01-proofreaders-rush",
         "narrative": "Stage 5 (Proofreader's Rush) displaying an instant misspelling correction tag after a decoy click.",
@@ -119,13 +119,13 @@
         "index": 1
       },
       "id": 4,
-      "durationMs": 298
+      "durationMs": 305
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 15773,
-      "endMs": 26733,
+      "startMs": 15829,
+      "endMs": 26789,
       "durationMs": 10960,
       "data": {
         "cueIndex": 2,
@@ -138,8 +138,8 @@
     {
       "kind": "screenshot",
       "label": "02-classic-static-page",
-      "startMs": 27210,
-      "endMs": 27524,
+      "startMs": 27268,
+      "endMs": 27571,
       "data": {
         "slug": "02-classic-static-page",
         "narrative": "Classic Static Page mode (?classic=1) with the CLASSIC HUD badge, non-fading crowd, and hidden striped Wordo.",
@@ -147,13 +147,13 @@
         "index": 2
       },
       "id": 6,
-      "durationMs": 314
+      "durationMs": 303
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 27524,
-      "endMs": 36404,
+      "startMs": 27571,
+      "endMs": 36451,
       "durationMs": 8880,
       "data": {
         "cueIndex": 3,
@@ -166,8 +166,8 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 27948,
-      "endMs": 28286,
+      "startMs": 28004,
+      "endMs": 28383,
       "point": {
         "x": 1182.8,
         "y": 502,
@@ -176,16 +176,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 27543
+        "glideStartMs": 27580
       },
       "id": 8,
-      "durationMs": 338
+      "durationMs": 379
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 29151,
-      "endMs": 29486,
+      "startMs": 29243,
+      "endMs": 29587,
       "point": {
         "x": 1146.3,
         "y": 800.2,
@@ -194,16 +194,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 28727
+        "glideStartMs": 28837
       },
       "id": 9,
-      "durationMs": 335
+      "durationMs": 344
     },
     {
       "kind": "screenshot",
       "label": "03-classic-progress",
-      "startMs": 36885,
-      "endMs": 37152,
+      "startMs": 36949,
+      "endMs": 37238,
       "data": {
         "slug": "03-classic-progress",
         "narrative": "Catching the striped Wordo bonus target and collecting valid words on the Classic Static Page.",
@@ -211,13 +211,13 @@
         "index": 3
       },
       "id": 10,
-      "durationMs": 267
+      "durationMs": 289
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 37152,
-      "endMs": 45952,
+      "startMs": 37238,
+      "endMs": 46038,
       "durationMs": 8800,
       "data": {
         "cueIndex": 4,
@@ -230,8 +230,8 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 37914,
-      "endMs": 38240,
+      "startMs": 38023,
+      "endMs": 38384,
       "point": {
         "x": 1212.9,
         "y": 264.2,
@@ -240,16 +240,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 37504
+        "glideStartMs": 37587
       },
       "id": 12,
-      "durationMs": 326
+      "durationMs": 361
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 39097,
-      "endMs": 39453,
+      "startMs": 39260,
+      "endMs": 39628,
       "point": {
         "x": 203.3,
         "y": 107.5,
@@ -258,16 +258,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 38687
+        "glideStartMs": 38840
       },
       "id": 13,
-      "durationMs": 356
+      "durationMs": 368
     },
     {
       "kind": "screenshot",
       "label": "04-stage-clear-modal",
-      "startMs": 46419,
-      "endMs": 46844,
+      "startMs": 46506,
+      "endMs": 46910,
       "data": {
         "slug": "04-stage-clear-modal",
         "narrative": "Stage Clear victory modal displaying star rating, score vs. isolated Classic personal best, accuracy, and Share Setup.",
@@ -275,13 +275,13 @@
         "index": 4
       },
       "id": 14,
-      "durationMs": 425
+      "durationMs": 404
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 46844,
-      "endMs": 57724,
+      "startMs": 46911,
+      "endMs": 57791,
       "durationMs": 10880,
       "data": {
         "cueIndex": 5,
@@ -294,8 +294,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Where's Wordo",
-      "startMs": 58201,
-      "endMs": 62061,
+      "startMs": 58316,
+      "endMs": 62445,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -323,7 +323,7 @@
         }
       },
       "id": 16,
-      "durationMs": 3860
+      "durationMs": 4129
     }
   ]
 }

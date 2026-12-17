@@ -3,8 +3,8 @@
   "slug": "02-synergy-and-powerups",
   "title": "Episode 2 — Collisions, Red-Pen Synergy & Powerups",
   "projectName": "Where's Wordo",
-  "generatedAt": "2026-12-17T06:18:41.473Z",
-  "clockOriginEpochMs": 1797488254005,
+  "generatedAt": "2026-12-17T14:58:39.012Z",
+  "clockOriginEpochMs": 1797519450482,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 62200,
-    "rawVideoDurationMs": 61680
+    "durationMs": 62640,
+    "rawVideoDurationMs": 62120
   },
   "segments": {
     "introSplash": {
-      "startMs": 2,
-      "endMs": 2492,
-      "durationMs": 2490,
+      "startMs": 7,
+      "endMs": 2556,
+      "durationMs": 2549,
       "label": "Collisions & Synergy Powerups"
     },
     "gameplay": {
-      "startMs": 2492,
-      "endMs": 57772,
-      "durationMs": 55280,
+      "startMs": 2556,
+      "endMs": 58205,
+      "durationMs": 55649,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 57772,
-      "endMs": 61650,
-      "durationMs": 3878,
+      "startMs": 58205,
+      "endMs": 62098,
+      "durationMs": 3893,
       "label": "Explore Where's Wordo"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 2: Bumper Press colliding physics, Red-Pen True/False synergy, and powerup hotbar",
         "status": "passed",
         "startMs": 0,
-        "endMs": 61653,
-        "durationMs": 61737
+        "endMs": 62100,
+        "durationMs": 62204
       }
     ]
   },
@@ -49,12 +49,12 @@
     {
       "kind": "splash_intro",
       "label": "Collisions & Synergy Powerups",
-      "startMs": 2,
-      "endMs": 2492,
+      "startMs": 7,
+      "endMs": 2556,
       "box": {
         "x": 166.1,
         "y": 311,
-        "width": 1107.8,
+        "width": 1107.7,
         "height": 404.3,
         "normX": 0.1154,
         "normY": 0.311,
@@ -74,13 +74,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2490
+      "durationMs": 2549
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2773,
-      "endMs": 13493,
+      "startMs": 3110,
+      "endMs": 13830,
       "durationMs": 10720,
       "data": {
         "cueIndex": 1,
@@ -93,8 +93,8 @@
     {
       "kind": "screenshot",
       "label": "01-bumper-press-collisions",
-      "startMs": 13962,
-      "endMs": 14251,
+      "startMs": 14304,
+      "endMs": 14614,
       "data": {
         "slug": "01-bumper-press-collisions",
         "narrative": "Stage 4 (Bumper Press) with drifting, gently rotating, and elastically colliding word tiles.",
@@ -102,13 +102,13 @@
         "index": 1
       },
       "id": 3,
-      "durationMs": 289
+      "durationMs": 310
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 14251,
-      "endMs": 25051,
+      "startMs": 14614,
+      "endMs": 25414,
       "durationMs": 10800,
       "data": {
         "cueIndex": 2,
@@ -121,8 +121,8 @@
     {
       "kind": "click",
       "label": "btn-red-pen",
-      "startMs": 14920,
-      "endMs": 15330,
+      "startMs": 15373,
+      "endMs": 15827,
       "point": {
         "x": 1356.6,
         "y": 972,
@@ -147,34 +147,34 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14251
+        "glideStartMs": 14614
       },
       "id": 5,
-      "durationMs": 410
+      "durationMs": 454
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 15768,
-      "endMs": 16115,
+      "startMs": 16331,
+      "endMs": 16713,
       "point": {
-        "x": 661,
-        "y": 575.1,
-        "normX": 0.459,
-        "normY": 0.5751
+        "x": 656.2,
+        "y": 580.4,
+        "normX": 0.4557,
+        "normY": 0.5804
       },
       "data": {
         "button": "left",
-        "glideStartMs": 15349
+        "glideStartMs": 15863
       },
       "id": 6,
-      "durationMs": 347
+      "durationMs": 382
     },
     {
       "kind": "click",
       "label": "btn-red-pen",
-      "startMs": 17321,
-      "endMs": 17734,
+      "startMs": 18016,
+      "endMs": 18450,
       "point": {
         "x": 1360,
         "y": 972,
@@ -199,34 +199,34 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 16628
+        "glideStartMs": 17224
       },
       "id": 7,
-      "durationMs": 413
+      "durationMs": 434
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 18179,
-      "endMs": 18519,
+      "startMs": 18919,
+      "endMs": 19268,
       "point": {
-        "x": 220.5,
-        "y": 891.6,
-        "normX": 0.1532,
-        "normY": 0.8916
+        "x": 235,
+        "y": 879.2,
+        "normX": 0.1632,
+        "normY": 0.8792
       },
       "data": {
         "button": "left",
-        "glideStartMs": 17755
+        "glideStartMs": 18478
       },
       "id": 8,
-      "durationMs": 340
+      "durationMs": 349
     },
     {
       "kind": "screenshot",
       "label": "02-red-pen-synergy",
-      "startMs": 25519,
-      "endMs": 25803,
+      "startMs": 25909,
+      "endMs": 26234,
       "data": {
         "slug": "02-red-pen-synergy",
         "narrative": "Concurrent True + False match triggering Sharp Eye Sync (+150) and charging the Powerup Gauge.",
@@ -234,13 +234,13 @@
         "index": 2
       },
       "id": 9,
-      "durationMs": 284
+      "durationMs": 325
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 25989,
-      "endMs": 36709,
+      "startMs": 26424,
+      "endMs": 37144,
       "durationMs": 10720,
       "data": {
         "cueIndex": 3,
@@ -253,30 +253,30 @@
     {
       "kind": "key",
       "label": "1",
-      "startMs": 25989,
-      "endMs": 26323,
+      "startMs": 26425,
+      "endMs": 26765,
       "data": {
         "key": "1"
       },
       "id": 11,
-      "durationMs": 334
+      "durationMs": 340
     },
     {
       "kind": "key",
       "label": "1",
-      "startMs": 26787,
-      "endMs": 27095,
+      "startMs": 27231,
+      "endMs": 27541,
       "data": {
         "key": "1"
       },
       "id": 12,
-      "durationMs": 308
+      "durationMs": 310
     },
     {
       "kind": "screenshot",
       "label": "03-loupe-and-freeze",
-      "startMs": 37175,
-      "endMs": 37476,
+      "startMs": 37629,
+      "endMs": 37918,
       "data": {
         "slug": "03-loupe-and-freeze",
         "narrative": "Time Freeze and Loupe Spotlight active together — motion halted and valid words glowing gold.",
@@ -284,13 +284,13 @@
         "index": 3
       },
       "id": 13,
-      "durationMs": 301
+      "durationMs": 289
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 37477,
-      "endMs": 45317,
+      "startMs": 37918,
+      "endMs": 45758,
       "durationMs": 7840,
       "data": {
         "cueIndex": 4,
@@ -303,37 +303,37 @@
     {
       "kind": "key",
       "label": "1",
-      "startMs": 37477,
-      "endMs": 37777,
+      "startMs": 37918,
+      "endMs": 38229,
       "data": {
         "key": "1"
       },
       "id": 15,
-      "durationMs": 300
+      "durationMs": 311
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 38692,
-      "endMs": 39023,
+      "startMs": 39193,
+      "endMs": 39534,
       "point": {
-        "x": 624.1,
-        "y": 727.5,
-        "normX": 0.4334,
-        "normY": 0.7275
+        "x": 1074.7,
+        "y": 600.8,
+        "normX": 0.7463,
+        "normY": 0.6008
       },
       "data": {
         "button": "left",
-        "glideStartMs": 38296
+        "glideStartMs": 38763
       },
       "id": 16,
-      "durationMs": 331
+      "durationMs": 341
     },
     {
       "kind": "screenshot",
       "label": "04-decoy-purge",
-      "startMs": 45793,
-      "endMs": 46098,
+      "startMs": 46232,
+      "endMs": 46529,
       "data": {
         "slug": "04-decoy-purge",
         "narrative": "Decoy Purge sweeping away half the decoys to leave real words wide open.",
@@ -341,13 +341,13 @@
         "index": 4
       },
       "id": 17,
-      "durationMs": 305
+      "durationMs": 297
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 46099,
-      "endMs": 57299,
+      "startMs": 46529,
+      "endMs": 57729,
       "durationMs": 11200,
       "data": {
         "cueIndex": 5,
@@ -360,8 +360,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Where's Wordo",
-      "startMs": 57772,
-      "endMs": 61650,
+      "startMs": 58205,
+      "endMs": 62098,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -378,18 +378,18 @@
         "installCmd": "./serve",
         "theme": "newGame",
         "qrBox": {
-          "x": 949,
-          "y": 375.8,
-          "width": 252.7,
-          "height": 279.4,
-          "normX": 0.659,
-          "normY": 0.3758,
-          "normWidth": 0.1755,
-          "normHeight": 0.2794
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
         }
       },
       "id": 19,
-      "durationMs": 3878
+      "durationMs": 3893
     }
   ]
 }
