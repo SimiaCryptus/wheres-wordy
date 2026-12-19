@@ -115,7 +115,7 @@
       "data": {
         "slug": "01-proofreaders-rush",
         "narrative": "Stage 5 (Proofreader's Rush) displaying an instant misspelling correction tag after a decoy click.",
-        "imageRelPath": "screenshots/01-01-proofreaders-rush.png",
+        "imageRelPath": "screenshots/01-01-proofreaders-rush.webp",
         "index": 1
       },
       "id": 4,
@@ -143,7 +143,7 @@
       "data": {
         "slug": "02-classic-static-page",
         "narrative": "Classic Static Page mode (?classic=1) with the CLASSIC HUD badge, non-fading crowd, and hidden striped Wordo.",
-        "imageRelPath": "screenshots/02-02-classic-static-page.png",
+        "imageRelPath": "screenshots/02-02-classic-static-page.webp",
         "index": 2
       },
       "id": 6,
@@ -207,7 +207,7 @@
       "data": {
         "slug": "03-classic-progress",
         "narrative": "Catching the striped Wordo bonus target and collecting valid words on the Classic Static Page.",
-        "imageRelPath": "screenshots/03-03-classic-progress.png",
+        "imageRelPath": "screenshots/03-03-classic-progress.webp",
         "index": 3
       },
       "id": 10,
@@ -271,7 +271,7 @@
       "data": {
         "slug": "04-stage-clear-modal",
         "narrative": "Stage Clear victory modal displaying star rating, score vs. isolated Classic personal best, accuracy, and Share Setup.",
-        "imageRelPath": "screenshots/04-04-stage-clear-modal.png",
+        "imageRelPath": "screenshots/04-04-stage-clear-modal.webp",
         "index": 4
       },
       "id": 14,

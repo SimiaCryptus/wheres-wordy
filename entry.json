@@ -12,11 +12,11 @@
   "video": "demo/demo.mp4",
   "thumbnail": "logo.svg",
   "screenshots": [
-    "demo/series/04-themes-and-adaptive-audio/screenshots/01-01-storybook-theme.png",
-    "demo/series/01-spotting-valid-words/screenshots/03-03-valid-word-streak.png",
-    "demo/series/02-synergy-and-powerups/screenshots/03-03-loupe-and-freeze.png",
-    "demo/series/03-modes-and-classic-page/screenshots/02-02-classic-static-page.png",
-    "demo/series/04-themes-and-adaptive-audio/screenshots/03-03-questlog-and-synth.png"
+    "demo/series/04-themes-and-adaptive-audio/screenshots/01-01-storybook-theme.webp",
+    "demo/series/01-spotting-valid-words/screenshots/03-03-valid-word-streak.webp",
+    "demo/series/02-synergy-and-powerups/screenshots/03-03-loupe-and-freeze.webp",
+    "demo/series/03-modes-and-classic-page/screenshots/02-02-classic-static-page.webp",
+    "demo/series/04-themes-and-adaptive-audio/screenshots/03-03-questlog-and-synth.webp"
   ],
   "order": 22,
   "section": "games",

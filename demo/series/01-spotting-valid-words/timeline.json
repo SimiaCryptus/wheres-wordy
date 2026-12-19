@@ -97,7 +97,7 @@
       "data": {
         "slug": "01-welcome-screen",
         "narrative": "Where's Wordo welcome overlay with Signature/Classic ruleset toggle, mode selector, and difficulty presets.",
-        "imageRelPath": "screenshots/01-01-welcome-screen.png",
+        "imageRelPath": "screenshots/01-01-welcome-screen.webp",
         "index": 1
       },
       "id": 3,
@@ -159,7 +159,7 @@
       "data": {
         "slug": "02-quiet-page-crowd",
         "narrative": "Stage 1 (The Quiet Page) live word cloud mixing everyday English words with gobbledygook decoys.",
-        "imageRelPath": "screenshots/02-02-quiet-page-crowd.png",
+        "imageRelPath": "screenshots/02-02-quiet-page-crowd.webp",
         "index": 2
       },
       "id": 6,
@@ -241,7 +241,7 @@
       "data": {
         "slug": "03-valid-word-streak",
         "narrative": "Ink-stamp bursts and rising score telemetry after collecting three consecutive valid words.",
-        "imageRelPath": "screenshots/03-03-valid-word-streak.png",
+        "imageRelPath": "screenshots/03-03-valid-word-streak.webp",
         "index": 3
       },
       "id": 11,
@@ -287,7 +287,7 @@
       "data": {
         "slug": "04-false-positive-penalty",
         "narrative": "Negative-point penalty popup and red wobble feedback after clicking a gobbledygook decoy.",
-        "imageRelPath": "screenshots/04-04-false-positive-penalty.png",
+        "imageRelPath": "screenshots/04-04-false-positive-penalty.webp",
         "index": 4
       },
       "id": 14,
@@ -326,7 +326,7 @@
       "data": {
         "slug": "05-pause-overlay",
         "narrative": "Clean Pause modal showing active stage and difficulty with Resume, Restart, Settings, and Main Menu actions.",
-        "imageRelPath": "screenshots/05-05-pause-overlay.png",
+        "imageRelPath": "screenshots/05-05-pause-overlay.webp",
         "index": 5
       },
       "id": 17,

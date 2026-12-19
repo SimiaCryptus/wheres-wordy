@@ -213,7 +213,7 @@
       "data": {
         "slug": "01-storybook-theme",
         "narrative": "Signature Storybook theme: warm cream illustrated-book paper with crimson and cobalt ink accents.",
-        "imageRelPath": "screenshots/01-01-storybook-theme.png",
+        "imageRelPath": "screenshots/01-01-storybook-theme.webp",
         "index": 1
       },
       "id": 7,
@@ -343,7 +343,7 @@
       "data": {
         "slug": "02-synthwave-theme",
         "narrative": "Synthwave theme transforming the entire Canvas playfield and HUD into ultraviolet neon.",
-        "imageRelPath": "screenshots/02-02-synthwave-theme.png",
+        "imageRelPath": "screenshots/02-02-synthwave-theme.webp",
         "index": 2
       },
       "id": 12,
@@ -525,7 +525,7 @@
       "data": {
         "slug": "03-questlog-and-synth",
         "narrative": "Quest Log warm parchment theme with the live Tartlet Soundtrack Synth drawer open during gameplay.",
-        "imageRelPath": "screenshots/03-03-questlog-and-synth.png",
+        "imageRelPath": "screenshots/03-03-questlog-and-synth.webp",
         "index": 3
       },
       "id": 19,

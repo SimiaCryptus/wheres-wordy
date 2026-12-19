@@ -98,7 +98,7 @@
       "data": {
         "slug": "01-bumper-press-collisions",
         "narrative": "Stage 4 (Bumper Press) with drifting, gently rotating, and elastically colliding word tiles.",
-        "imageRelPath": "screenshots/01-01-bumper-press-collisions.png",
+        "imageRelPath": "screenshots/01-01-bumper-press-collisions.webp",
         "index": 1
       },
       "id": 3,
@@ -230,7 +230,7 @@
       "data": {
         "slug": "02-red-pen-synergy",
         "narrative": "Concurrent True + False match triggering Sharp Eye Sync (+150) and charging the Powerup Gauge.",
-        "imageRelPath": "screenshots/02-02-red-pen-synergy.png",
+        "imageRelPath": "screenshots/02-02-red-pen-synergy.webp",
         "index": 2
       },
       "id": 9,
@@ -280,7 +280,7 @@
       "data": {
         "slug": "03-loupe-and-freeze",
         "narrative": "Time Freeze and Loupe Spotlight active together — motion halted and valid words glowing gold.",
-        "imageRelPath": "screenshots/03-03-loupe-and-freeze.png",
+        "imageRelPath": "screenshots/03-03-loupe-and-freeze.webp",
         "index": 3
       },
       "id": 13,
@@ -337,7 +337,7 @@
       "data": {
         "slug": "04-decoy-purge",
         "narrative": "Decoy Purge sweeping away half the decoys to leave real words wide open.",
-        "imageRelPath": "screenshots/04-04-decoy-purge.png",
+        "imageRelPath": "screenshots/04-04-decoy-purge.webp",
         "index": 4
       },
       "id": 17,

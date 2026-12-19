@@ -30,25 +30,25 @@
         {
           "kind": "screenshot",
           "text": "Stage 5 (Proofreader's Rush) displaying an instant misspelling correction tag after a decoy click.",
-          "imageRelPath": "screenshots/01-01-proofreaders-rush.png",
+          "imageRelPath": "screenshots/01-01-proofreaders-rush.webp",
           "alt": "Stage 5 (Proofreader's Rush) displaying an instant misspelling correction tag after a decoy click."
         },
         {
           "kind": "screenshot",
           "text": "Classic Static Page mode (?classic=1) with the CLASSIC HUD badge, non-fading crowd, and hidden striped Wordo.",
-          "imageRelPath": "screenshots/02-02-classic-static-page.png",
+          "imageRelPath": "screenshots/02-02-classic-static-page.webp",
           "alt": "Classic Static Page mode (?classic=1) with the CLASSIC HUD badge, non-fading crowd, and hidden striped Wordo."
         },
         {
           "kind": "screenshot",
           "text": "Catching the striped Wordo bonus target and collecting valid words on the Classic Static Page.",
-          "imageRelPath": "screenshots/03-03-classic-progress.png",
+          "imageRelPath": "screenshots/03-03-classic-progress.webp",
           "alt": "Catching the striped Wordo bonus target and collecting valid words on the Classic Static Page."
         },
         {
           "kind": "screenshot",
           "text": "Stage Clear victory modal displaying star rating, score vs. isolated Classic personal best, accuracy, and Share Setup.",
-          "imageRelPath": "screenshots/04-04-stage-clear-modal.png",
+          "imageRelPath": "screenshots/04-04-stage-clear-modal.webp",
           "alt": "Stage Clear victory modal displaying star rating, score vs. isolated Classic personal best, accuracy, and Share Setup."
         }
       ],

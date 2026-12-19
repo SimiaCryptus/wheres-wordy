@@ -30,31 +30,31 @@
         {
           "kind": "screenshot",
           "text": "Where's Wordo welcome overlay with Signature/Classic ruleset toggle, mode selector, and difficulty presets.",
-          "imageRelPath": "screenshots/01-01-welcome-screen.png",
+          "imageRelPath": "screenshots/01-01-welcome-screen.webp",
           "alt": "Where's Wordo welcome overlay with Signature/Classic ruleset toggle, mode selector, and difficulty presets."
         },
         {
           "kind": "screenshot",
           "text": "Stage 1 (The Quiet Page) live word cloud mixing everyday English words with gobbledygook decoys.",
-          "imageRelPath": "screenshots/02-02-quiet-page-crowd.png",
+          "imageRelPath": "screenshots/02-02-quiet-page-crowd.webp",
           "alt": "Stage 1 (The Quiet Page) live word cloud mixing everyday English words with gobbledygook decoys."
         },
         {
           "kind": "screenshot",
           "text": "Ink-stamp bursts and rising score telemetry after collecting three consecutive valid words.",
-          "imageRelPath": "screenshots/03-03-valid-word-streak.png",
+          "imageRelPath": "screenshots/03-03-valid-word-streak.webp",
           "alt": "Ink-stamp bursts and rising score telemetry after collecting three consecutive valid words."
         },
         {
           "kind": "screenshot",
           "text": "Negative-point penalty popup and red wobble feedback after clicking a gobbledygook decoy.",
-          "imageRelPath": "screenshots/04-04-false-positive-penalty.png",
+          "imageRelPath": "screenshots/04-04-false-positive-penalty.webp",
           "alt": "Negative-point penalty popup and red wobble feedback after clicking a gobbledygook decoy."
         },
         {
           "kind": "screenshot",
           "text": "Clean Pause modal showing active stage and difficulty with Resume, Restart, Settings, and Main Menu actions.",
-          "imageRelPath": "screenshots/05-05-pause-overlay.png",
+          "imageRelPath": "screenshots/05-05-pause-overlay.webp",
           "alt": "Clean Pause modal showing active stage and difficulty with Resume, Restart, Settings, and Main Menu actions."
         }
       ],
