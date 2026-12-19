@@ -1,11 +1,7 @@
 {
   "id": "wheres-wordy",
   "title": "Where's Wordo",
-  "tags": [
-    "Puzzle & Math",
-    "Word",
-    "Educational"
-  ],
+  "tags": ["Puzzle & Math", "Word", "Educational"],
   "category": "game",
   "href": "index.html",
   "readme": "COGNOTIK.md",
