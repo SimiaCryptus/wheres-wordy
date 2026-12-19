@@ -25,6 +25,7 @@ export default [
       globals: {
         ...globals.browser,
         ...globals.node,
+        ResizeObserver: 'readonly',
       },
     },
     rules: {
