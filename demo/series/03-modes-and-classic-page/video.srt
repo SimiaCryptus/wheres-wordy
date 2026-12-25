@@ -1,20 +1,20 @@
 1
-00:00:02,878 --> 00:00:15,038
+00:00:02,965 --> 00:00:15,125
 Higher stages like Proofreader's Rush pit your eyes against famously tricky English misspellings. If a sneaky typo trips you up, Where's Wordo flashes the exact spelling correction right on screen.
 
 2
-00:00:15,829 --> 00:00:26,789
+00:00:16,636 --> 00:00:27,596
 Prefer a calm, unhurried seek-and-find? Switch to Classic Static Page mode for a still word cloud with zero timers, zero collisions, and a hidden striped Wordo target.
 
 3
-00:00:27,571 --> 00:00:36,451
+00:00:29,254 --> 00:00:38,134
 Scan the static page at your own pace, catching the red-and-white-striped Wordo for two-and-a-half times points while circling every remaining valid word.
 
 4
-00:00:37,238 --> 00:00:46,038
+00:00:39,472 --> 00:00:48,272
 Clear every valid word to earn your star rating, accuracy breakdown, isolated personal best, and a shareable setup link right in the URL.
 
 5
-00:00:46,911 --> 00:00:57,791
+00:00:49,537 --> 00:01:00,417
 Whether you crave high-speed proofreading chaos or a relaxed printed-page hunt, Where's Wordo adapts to your pace. Next, we will showcase themes and adaptive music.
 

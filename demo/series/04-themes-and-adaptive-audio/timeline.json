@@ -3,8 +3,8 @@
   "slug": "04-themes-and-adaptive-audio",
   "title": "Episode 4 — Themes & Adaptive Soundtrack",
   "projectName": "Where's Wordo",
-  "generatedAt": "2026-12-17T15:01:50.616Z",
-  "clockOriginEpochMs": 1797519610758,
+  "generatedAt": "2026-12-25T03:13:56.077Z",
+  "clockOriginEpochMs": 1798168367950,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 68960,
-    "rawVideoDurationMs": 68440
+    "durationMs": 62680,
+    "rawVideoDurationMs": 62160
   },
   "segments": {
     "introSplash": {
-      "startMs": 12,
-      "endMs": 2850,
-      "durationMs": 2838,
+      "startMs": 2,
+      "endMs": 2476,
+      "durationMs": 2474,
       "label": "Themes & Adaptive Soundtrack"
     },
     "gameplay": {
-      "startMs": 2850,
-      "endMs": 64180,
-      "durationMs": 61330,
+      "startMs": 2476,
+      "endMs": 58276,
+      "durationMs": 55800,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 64180,
-      "endMs": 68400,
-      "durationMs": 4220,
+      "startMs": 58276,
+      "endMs": 62165,
+      "durationMs": 3889,
       "label": "Explore Where's Wordo"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 4: Live ThemeCAD theme switching (Storybook, Synthwave, Quest Log) and Tartlet Synth drawer",
         "status": "passed",
         "startMs": 0,
-        "endMs": 68402,
-        "durationMs": 68680
+        "endMs": 62166,
+        "durationMs": 62229
       }
     ]
   },
@@ -49,17 +49,17 @@
     {
       "kind": "splash_intro",
       "label": "Themes & Adaptive Soundtrack",
-      "startMs": 12,
-      "endMs": 2850,
+      "startMs": 2,
+      "endMs": 2476,
       "box": {
-        "x": 161.2,
-        "y": 298.7,
-        "width": 1117.6,
-        "height": 407.9,
-        "normX": 0.112,
-        "normY": 0.2987,
-        "normWidth": 0.7761,
-        "normHeight": 0.4079
+        "x": 168.4,
+        "y": 316.7,
+        "width": 1103.2,
+        "height": 402.6,
+        "normX": 0.1169,
+        "normY": 0.3167,
+        "normWidth": 0.7661,
+        "normHeight": 0.4026
       },
       "data": {
         "badge": "Episode 4",
@@ -73,13 +73,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2838
+      "durationMs": 2474
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 4050,
-      "endMs": 14450,
+      "startMs": 2751,
+      "endMs": 13151,
       "durationMs": 10400,
       "data": {
         "cueIndex": 1,
@@ -92,8 +92,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 14944,
-      "endMs": 23104,
+      "startMs": 13617,
+      "endMs": 21777,
       "durationMs": 8160,
       "data": {
         "cueIndex": 2,
@@ -106,8 +106,8 @@
     {
       "kind": "click",
       "label": "btn-settings",
-      "startMs": 16592,
-      "endMs": 17362,
+      "startMs": 14298,
+      "endMs": 14730,
       "point": {
         "x": 1306,
         "y": 28,
@@ -133,16 +133,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14944
+        "glideStartMs": 13617
       },
       "id": 4,
-      "durationMs": 770
+      "durationMs": 432
     },
     {
       "kind": "click",
       "label": "Storybook",
-      "startMs": 20498,
-      "endMs": 21284,
+      "startMs": 16357,
+      "endMs": 16855,
       "point": {
         "x": 886.5,
         "y": 772,
@@ -166,16 +166,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 17410
+        "glideStartMs": 14741
       },
       "id": 5,
-      "durationMs": 786
+      "durationMs": 498
     },
     {
       "kind": "click",
       "label": "Close",
-      "startMs": 23753,
-      "endMs": 24436,
+      "startMs": 18418,
+      "endMs": 18917,
       "point": {
         "x": 927,
         "y": 118,
@@ -200,16 +200,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 21284
+        "glideStartMs": 16855
       },
       "id": 6,
-      "durationMs": 683
+      "durationMs": 499
     },
     {
       "kind": "screenshot",
       "label": "01-storybook-theme",
-      "startMs": 25257,
-      "endMs": 25958,
+      "startMs": 22259,
+      "endMs": 22871,
       "data": {
         "slug": "01-storybook-theme",
         "narrative": "Signature Storybook theme: warm cream illustrated-book paper with crimson and cobalt ink accents.",
@@ -217,13 +217,13 @@
         "index": 1
       },
       "id": 7,
-      "durationMs": 701
+      "durationMs": 612
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 25958,
-      "endMs": 36198,
+      "startMs": 22871,
+      "endMs": 33111,
       "durationMs": 10240,
       "data": {
         "cueIndex": 3,
@@ -236,8 +236,8 @@
     {
       "kind": "click",
       "label": "btn-settings",
-      "startMs": 27748,
-      "endMs": 28443,
+      "startMs": 23532,
+      "endMs": 23957,
       "point": {
         "x": 1306,
         "y": 28,
@@ -263,16 +263,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 25958
+        "glideStartMs": 22872
       },
       "id": 9,
-      "durationMs": 695
+      "durationMs": 425
     },
     {
       "kind": "click",
       "label": "Synthwave",
-      "startMs": 30988,
-      "endMs": 31846,
+      "startMs": 25437,
+      "endMs": 25929,
       "point": {
         "x": 814.5,
         "y": 732,
@@ -296,16 +296,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 28443
+        "glideStartMs": 23957
       },
       "id": 10,
-      "durationMs": 858
+      "durationMs": 492
     },
     {
       "kind": "click",
       "label": "Close",
-      "startMs": 34356,
-      "endMs": 35087,
+      "startMs": 27461,
+      "endMs": 27945,
       "point": {
         "x": 927,
         "y": 118,
@@ -330,16 +330,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 31846
+        "glideStartMs": 25929
       },
       "id": 11,
-      "durationMs": 731
+      "durationMs": 484
     },
     {
       "kind": "screenshot",
       "label": "02-synthwave-theme",
-      "startMs": 36834,
-      "endMs": 37543,
+      "startMs": 33592,
+      "endMs": 34238,
       "data": {
         "slug": "02-synthwave-theme",
         "narrative": "Synthwave theme transforming the entire Canvas playfield and HUD into ultraviolet neon.",
@@ -347,13 +347,13 @@
         "index": 2
       },
       "id": 12,
-      "durationMs": 709
+      "durationMs": 646
     },
     {
       "kind": "click",
       "label": "btn-settings",
-      "startMs": 38927,
-      "endMs": 39571,
+      "startMs": 34916,
+      "endMs": 35331,
       "point": {
         "x": 1306,
         "y": 28,
@@ -379,16 +379,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 37543
+        "glideStartMs": 34239
       },
       "id": 13,
-      "durationMs": 644
+      "durationMs": 415
     },
     {
       "kind": "click",
       "label": "Quest Log",
-      "startMs": 42255,
-      "endMs": 43121,
+      "startMs": 36835,
+      "endMs": 37371,
       "point": {
         "x": 711.3,
         "y": 772,
@@ -412,16 +412,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 39571
+        "glideStartMs": 35331
       },
       "id": 14,
-      "durationMs": 866
+      "durationMs": 536
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 43121,
-      "endMs": 54321,
+      "startMs": 37371,
+      "endMs": 48571,
       "durationMs": 11200,
       "data": {
         "cueIndex": 4,
@@ -434,8 +434,8 @@
     {
       "kind": "click",
       "label": "btn-toggle-synth",
-      "startMs": 45769,
-      "endMs": 46735,
+      "startMs": 38830,
+      "endMs": 39323,
       "point": {
         "x": 718,
         "y": 816,
@@ -460,16 +460,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 43121
+        "glideStartMs": 37371
       },
       "id": 16,
-      "durationMs": 966
+      "durationMs": 493
     },
     {
       "kind": "click",
       "label": "Close",
-      "startMs": 49756,
-      "endMs": 50547,
+      "startMs": 40833,
+      "endMs": 41327,
       "point": {
         "x": 927,
         "y": 118,
@@ -494,34 +494,34 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 46765
+        "glideStartMs": 39334
       },
       "id": 17,
-      "durationMs": 791
+      "durationMs": 494
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 51406,
-      "endMs": 51970,
+      "startMs": 41769,
+      "endMs": 42129,
       "point": {
-        "x": 817.8,
-        "y": 397.1,
-        "normX": 0.5679,
-        "normY": 0.3971
+        "x": 1268.1,
+        "y": 605.8,
+        "normX": 0.8806,
+        "normY": 0.6058
       },
       "data": {
         "button": "left",
-        "glideStartMs": 50596
+        "glideStartMs": 41333
       },
       "id": 18,
-      "durationMs": 564
+      "durationMs": 360
     },
     {
       "kind": "screenshot",
       "label": "03-questlog-and-synth",
-      "startMs": 54894,
-      "endMs": 55592,
+      "startMs": 49064,
+      "endMs": 49812,
       "data": {
         "slug": "03-questlog-and-synth",
         "narrative": "Quest Log warm parchment theme with the live Tartlet Soundtrack Synth drawer open during gameplay.",
@@ -529,13 +529,13 @@
         "index": 3
       },
       "id": 19,
-      "durationMs": 698
+      "durationMs": 748
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 55592,
-      "endMs": 63592,
+      "startMs": 49812,
+      "endMs": 57812,
       "durationMs": 8000,
       "data": {
         "cueIndex": 5,
@@ -548,17 +548,17 @@
     {
       "kind": "splash_outro",
       "label": "Explore Where's Wordo",
-      "startMs": 64180,
-      "endMs": 68400,
+      "startMs": 58276,
+      "endMs": 62165,
       "box": {
-        "x": 164.3,
-        "y": 266.1,
-        "width": 1111.5,
-        "height": 486,
-        "normX": 0.1141,
-        "normY": 0.2661,
-        "normWidth": 0.7718,
-        "normHeight": 0.486
+        "x": 167.2,
+        "y": 273.7,
+        "width": 1105.6,
+        "height": 483.4,
+        "normX": 0.1161,
+        "normY": 0.2737,
+        "normWidth": 0.7678,
+        "normHeight": 0.4834
       },
       "data": {
         "heading": "Explore Where's Wordo",
@@ -566,18 +566,18 @@
         "installCmd": "./serve",
         "theme": "questLog",
         "qrBox": {
-          "x": 951.4,
-          "y": 362.2,
-          "width": 255.3,
-          "height": 282.2,
-          "normX": 0.6607,
-          "normY": 0.3622,
-          "normWidth": 0.1773,
-          "normHeight": 0.2822
+          "x": 949,
+          "y": 375.8,
+          "width": 252.7,
+          "height": 279.4,
+          "normX": 0.659,
+          "normY": 0.3758,
+          "normWidth": 0.1755,
+          "normHeight": 0.2794
         }
       },
       "id": 21,
-      "durationMs": 4220
+      "durationMs": 3889
     }
   ]
 }

@@ -3,8 +3,8 @@
   "slug": "03-modes-and-classic-page",
   "title": "Episode 3 — Misspellings & Classic Static Page",
   "projectName": "Where's Wordo",
-  "generatedAt": "2026-12-17T15:00:10.399Z",
-  "clockOriginEpochMs": 1797519519107,
+  "generatedAt": "2026-12-25T03:12:47.870Z",
+  "clockOriginEpochMs": 1798168297075,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 63120,
-    "rawVideoDurationMs": 62600
+    "durationMs": 65320,
+    "rawVideoDurationMs": 64800
   },
   "segments": {
     "introSplash": {
-      "startMs": 3,
-      "endMs": 2513,
-      "durationMs": 2510,
+      "startMs": 4,
+      "endMs": 2509,
+      "durationMs": 2505,
       "label": "Misspellings & Classic Page"
     },
     "gameplay": {
-      "startMs": 2513,
-      "endMs": 58316,
-      "durationMs": 55803,
+      "startMs": 2509,
+      "endMs": 60883,
+      "durationMs": 58374,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 58316,
-      "endMs": 62445,
-      "durationMs": 4129,
+      "startMs": 60883,
+      "endMs": 64767,
+      "durationMs": 3884,
       "label": "Explore Where's Wordo"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Stage 5 misspelling correction feedback, Classic Static Page mode, and victory review",
         "status": "passed",
         "startMs": 0,
-        "endMs": 62447,
-        "durationMs": 62524
+        "endMs": 64769,
+        "durationMs": 64851
       }
     ]
   },
@@ -49,8 +49,8 @@
     {
       "kind": "splash_intro",
       "label": "Misspellings & Classic Page",
-      "startMs": 3,
-      "endMs": 2513,
+      "startMs": 4,
+      "endMs": 2509,
       "box": {
         "x": 165.1,
         "y": 308.5,
@@ -73,13 +73,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2510
+      "durationMs": 2505
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2878,
-      "endMs": 15038,
+      "startMs": 2965,
+      "endMs": 15125,
       "durationMs": 12160,
       "data": {
         "cueIndex": 1,
@@ -92,26 +92,26 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 3967,
-      "endMs": 4346,
+      "startMs": 4061,
+      "endMs": 4441,
       "point": {
-        "x": 841.8,
-        "y": 583.1,
-        "normX": 0.5846,
-        "normY": 0.5831
+        "x": 842.1,
+        "y": 583,
+        "normX": 0.5848,
+        "normY": 0.583
       },
       "data": {
         "button": "left",
-        "glideStartMs": 3508
+        "glideStartMs": 3599
       },
       "id": 3,
-      "durationMs": 379
+      "durationMs": 380
     },
     {
       "kind": "screenshot",
       "label": "01-proofreaders-rush",
-      "startMs": 15524,
-      "endMs": 15829,
+      "startMs": 15610,
+      "endMs": 16635,
       "data": {
         "slug": "01-proofreaders-rush",
         "narrative": "Stage 5 (Proofreader's Rush) displaying an instant misspelling correction tag after a decoy click.",
@@ -119,13 +119,13 @@
         "index": 1
       },
       "id": 4,
-      "durationMs": 305
+      "durationMs": 1025
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 15829,
-      "endMs": 26789,
+      "startMs": 16636,
+      "endMs": 27596,
       "durationMs": 10960,
       "data": {
         "cueIndex": 2,
@@ -138,8 +138,8 @@
     {
       "kind": "screenshot",
       "label": "02-classic-static-page",
-      "startMs": 27268,
-      "endMs": 27571,
+      "startMs": 28105,
+      "endMs": 29253,
       "data": {
         "slug": "02-classic-static-page",
         "narrative": "Classic Static Page mode (?classic=1) with the CLASSIC HUD badge, non-fading crowd, and hidden striped Wordo.",
@@ -147,13 +147,13 @@
         "index": 2
       },
       "id": 6,
-      "durationMs": 303
+      "durationMs": 1148
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 27571,
-      "endMs": 36451,
+      "startMs": 29254,
+      "endMs": 38134,
       "durationMs": 8880,
       "data": {
         "cueIndex": 3,
@@ -166,8 +166,8 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 28004,
-      "endMs": 28383,
+      "startMs": 29802,
+      "endMs": 30218,
       "point": {
         "x": 1182.8,
         "y": 502,
@@ -176,16 +176,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 27580
+        "glideStartMs": 29277
       },
       "id": 8,
-      "durationMs": 379
+      "durationMs": 416
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 29243,
-      "endMs": 29587,
+      "startMs": 31206,
+      "endMs": 31574,
       "point": {
         "x": 1146.3,
         "y": 800.2,
@@ -194,16 +194,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 28837
+        "glideStartMs": 30686
       },
       "id": 9,
-      "durationMs": 344
+      "durationMs": 368
     },
     {
       "kind": "screenshot",
       "label": "03-classic-progress",
-      "startMs": 36949,
-      "endMs": 37238,
+      "startMs": 38617,
+      "endMs": 39472,
       "data": {
         "slug": "03-classic-progress",
         "narrative": "Catching the striped Wordo bonus target and collecting valid words on the Classic Static Page.",
@@ -211,13 +211,13 @@
         "index": 3
       },
       "id": 10,
-      "durationMs": 289
+      "durationMs": 855
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 37238,
-      "endMs": 46038,
+      "startMs": 39472,
+      "endMs": 48272,
       "durationMs": 8800,
       "data": {
         "cueIndex": 4,
@@ -230,8 +230,8 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 38023,
-      "endMs": 38384,
+      "startMs": 40313,
+      "endMs": 40658,
       "point": {
         "x": 1212.9,
         "y": 264.2,
@@ -240,16 +240,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 37587
+        "glideStartMs": 39840
       },
       "id": 12,
-      "durationMs": 361
+      "durationMs": 345
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 39260,
-      "endMs": 39628,
+      "startMs": 41580,
+      "endMs": 41949,
       "point": {
         "x": 203.3,
         "y": 107.5,
@@ -258,16 +258,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 38840
+        "glideStartMs": 41103
       },
       "id": 13,
-      "durationMs": 368
+      "durationMs": 369
     },
     {
       "kind": "screenshot",
       "label": "04-stage-clear-modal",
-      "startMs": 46506,
-      "endMs": 46910,
+      "startMs": 48740,
+      "endMs": 49537,
       "data": {
         "slug": "04-stage-clear-modal",
         "narrative": "Stage Clear victory modal displaying star rating, score vs. isolated Classic personal best, accuracy, and Share Setup.",
@@ -275,13 +275,13 @@
         "index": 4
       },
       "id": 14,
-      "durationMs": 404
+      "durationMs": 797
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 46911,
-      "endMs": 57791,
+      "startMs": 49537,
+      "endMs": 60417,
       "durationMs": 10880,
       "data": {
         "cueIndex": 5,
@@ -294,8 +294,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Where's Wordo",
-      "startMs": 58316,
-      "endMs": 62445,
+      "startMs": 60883,
+      "endMs": 64767,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -323,7 +323,7 @@
         }
       },
       "id": 16,
-      "durationMs": 4129
+      "durationMs": 3884
     }
   ]
 }
