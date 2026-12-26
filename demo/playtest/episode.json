@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "slug": "playtest",
+  "title": "Where's Wordo — Difficulty Playtest & Calibration Report",
+  "projectName": "Where's Wordo",
+  "generatedAt": "2026-12-26T19:43:02.180Z",
+  "stats": {
+    "sectionsTotal": 3,
+    "sectionsPassed": 3,
+    "sectionsFailed": 0,
+    "screenshots": 6
+  },
+  "video": null,
+  "playtestSummary": {
+    "schemaVersion": 1,
+    "gameId": "wheres-wordy",
+    "gameTitle": "Where's Wordo",
+    "archetype": "Crowd Word Spotting / Visual Reflex",
+    "scoringMode": "endless-score",
+    "generatedAt": "2026-12-26T19:43:02.112Z",
+    "totalTrials": 14,
+    "tiers": [
+      {
+        "difficultyId": "grade-3",
+        "difficultyLabel": "Grade 3",
+        "difficultyRank": 3,
+        "levelOrMode": "campaign-S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 3740,
+        "p25Score": 3519.5,
+        "p75Score": 3960.5,
+        "meanScore": 3740,
+        "medianElapsedMs": 6408,
+        "p90ElapsedMs": 6494,
+        "meanMoves": 8.5,
+        "meanProgress": 0.667,
+        "meanMistakes": 0.5,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-3&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "lifetimeMs": 10500,
+          "speedMult": 0.35,
+          "populationScale": 0.62,
+          "validRatio": 0.44,
+          "falsePenalty": 25,
+          "decoyShift": -2,
+          "timerScale": 1.5
+        }
+      },
+      {
+        "difficultyId": "grade-5",
+        "difficultyLabel": "Grade 5",
+        "difficultyRank": 5,
+        "levelOrMode": "campaign-S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 5337,
+        "p25Score": 4838,
+        "p75Score": 5836,
+        "meanScore": 5337,
+        "medianElapsedMs": 6317,
+        "p90ElapsedMs": 6436,
+        "meanMoves": 10.5,
+        "meanProgress": 0.833,
+        "meanMistakes": 0.5,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-5&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "lifetimeMs": 9100,
+          "speedMult": 0.54,
+          "populationScale": 0.73,
+          "validRatio": 0.41,
+          "falsePenalty": 55,
+          "decoyShift": -1,
+          "timerScale": 1.36
+        }
+      },
+      {
+        "difficultyId": "grade-7",
+        "difficultyLabel": "Grade 7",
+        "difficultyRank": 7,
+        "levelOrMode": "campaign-S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 4050,
+        "p25Score": 3186.5,
+        "p75Score": 4913.5,
+        "meanScore": 4050,
+        "medianElapsedMs": 6341,
+        "p90ElapsedMs": 6535,
+        "meanMoves": 10,
+        "meanProgress": 0.708,
+        "meanMistakes": 1.5,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-7&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "lifetimeMs": 7600,
+          "speedMult": 0.72,
+          "populationScale": 0.84,
+          "validRatio": 0.37,
+          "falsePenalty": 80,
+          "decoyShift": -1,
+          "timerScale": 1.21
+        }
+      },
+      {
+        "difficultyId": "grade-10",
+        "difficultyLabel": "Grade 10 (Normal)",
+        "difficultyRank": 10,
+        "levelOrMode": "campaign-S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 3534.5,
+        "p25Score": 3067.3,
+        "p75Score": 4001.8,
+        "meanScore": 3534.5,
+        "medianElapsedMs": 6237,
+        "p90ElapsedMs": 6298,
+        "meanMoves": 9,
+        "meanProgress": 0.708,
+        "meanMistakes": 0.5,
+        "sampleConfigUrl": "../../index.html?seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "lifetimeMs": 5500,
+          "speedMult": 1,
+          "populationScale": 1,
+          "validRatio": 0.32,
+          "falsePenalty": 125,
+          "decoyShift": 0,
+          "timerScale": 1
+        }
+      },
+      {
+        "difficultyId": "hard",
+        "difficultyLabel": "Hard",
+        "difficultyRank": 11,
+        "levelOrMode": "campaign-S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 4227.5,
+        "p25Score": 3946.3,
+        "p75Score": 4508.8,
+        "meanScore": 4227.5,
+        "medianElapsedMs": 6094,
+        "p90ElapsedMs": 6099,
+        "meanMoves": 10,
+        "meanProgress": 0.792,
+        "meanMistakes": 0.5,
+        "sampleConfigUrl": "../../index.html?difficulty=hard&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "lifetimeMs": 4600,
+          "speedMult": 1.23,
+          "populationScale": 1.12,
+          "validRatio": 0.29,
+          "falsePenalty": 190,
+          "decoyShift": 1,
+          "timerScale": 0.91
+        }
+      },
+      {
+        "difficultyId": "very-hard",
+        "difficultyLabel": "Very Hard",
+        "difficultyRank": 12,
+        "levelOrMode": "campaign-S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 2861.5,
+        "p25Score": 2717.3,
+        "p75Score": 3005.8,
+        "meanScore": 2861.5,
+        "medianElapsedMs": 6139,
+        "p90ElapsedMs": 6163,
+        "meanMoves": 10,
+        "meanProgress": 0.708,
+        "meanMistakes": 1.5,
+        "sampleConfigUrl": "../../index.html?difficulty=very-hard&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "lifetimeMs": 3800,
+          "speedMult": 1.47,
+          "populationScale": 1.24,
+          "validRatio": 0.25,
+          "falsePenalty": 260,
+          "decoyShift": 2,
+          "timerScale": 0.81
+        }
+      },
+      {
+        "difficultyId": "insane",
+        "difficultyLabel": "Insane",
+        "difficultyRank": 13,
+        "levelOrMode": "campaign-S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 2969.5,
+        "p25Score": 2578.8,
+        "p75Score": 3360.3,
+        "meanScore": 2969.5,
+        "medianElapsedMs": 6456,
+        "p90ElapsedMs": 6522,
+        "meanMoves": 9,
+        "meanProgress": 0.667,
+        "meanMistakes": 1,
+        "sampleConfigUrl": "../../index.html?difficulty=insane&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "lifetimeMs": 2900,
+          "speedMult": 1.7,
+          "populationScale": 1.36,
+          "validRatio": 0.22,
+          "falsePenalty": 325,
+          "decoyShift": 3,
+          "timerScale": 0.72
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-3",
+        "levelOrMode": "campaign-S1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 3 (campaign-S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-5",
+        "levelOrMode": "campaign-S1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 5 (campaign-S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-7",
+        "levelOrMode": "campaign-S1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 7 (campaign-S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-10",
+        "levelOrMode": "campaign-S1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 10 (Normal) (campaign-S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "hard",
+        "levelOrMode": "campaign-S1",
+        "metric": "2/2 timeouts",
+        "message": "Hard (campaign-S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "very-hard",
+        "levelOrMode": "campaign-S1",
+        "metric": "2/2 timeouts",
+        "message": "Very Hard (campaign-S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "insane",
+        "levelOrMode": "campaign-S1",
+        "metric": "2/2 timeouts",
+        "message": "Insane (campaign-S1) timed out in 2/2 trials."
+      }
+    ],
+    "verdict": "needs-tuning",
+    "notes": [
+      "Fair dictionary-based bot reading ONLY visible floating strings & screen coordinates (never reading hidden isValid flags).",
+      "Average profile: 220ms reaction + crowd-size scan latency, 8% decoy-click rate.",
+      "Tested 2 seeded trials across 7 difficulty tiers."
+    ]
+  },
+  "sections": [
+    {
+      "title": "Empirical Benchmark Sweep",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "Welcome to the Where's Wordo difficulty calibration report. A fair Playwright bot reads only visible floating word strings on screen, judges them against its own English dictionary with human reading latency, and clicks targets via real pointer input."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot crowd spotting at grade-3 (cal-01).",
+          "imageRelPath": "screenshots/01-mid-grade-3.webp",
+          "alt": "Live fair-bot crowd spotting at grade-3 (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?difficulty=grade-3&seed=cal-01",
+            "difficultyId": "grade-3",
+            "levelOrMode": "campaign-S1",
+            "seed": "cal-01",
+            "params": {
+              "lifetimeMs": 10500,
+              "speedMult": 0.35,
+              "populationScale": 0.62,
+              "validRatio": 0.44,
+              "falsePenalty": 25,
+              "decoyShift": -2,
+              "timerScale": 1.5
+            }
+          }
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot crowd spotting at grade-10 (cal-01).",
+          "imageRelPath": "screenshots/02-mid-grade-10.webp",
+          "alt": "Live fair-bot crowd spotting at grade-10 (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?seed=cal-01",
+            "difficultyId": "grade-10",
+            "levelOrMode": "campaign-S1",
+            "seed": "cal-01",
+            "params": {
+              "lifetimeMs": 5500,
+              "speedMult": 1,
+              "populationScale": 1,
+              "validRatio": 0.32,
+              "falsePenalty": 125,
+              "decoyShift": 0,
+              "timerScale": 1
+            }
+          }
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot crowd spotting at insane (cal-01).",
+          "imageRelPath": "screenshots/03-mid-insane.webp",
+          "alt": "Live fair-bot crowd spotting at insane (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?difficulty=insane&seed=cal-01",
+            "difficultyId": "insane",
+            "levelOrMode": "campaign-S1",
+            "seed": "cal-01",
+            "params": {
+              "lifetimeMs": 2900,
+              "speedMult": 1.7,
+              "populationScale": 1.36,
+              "validRatio": 0.22,
+              "falsePenalty": 325,
+              "decoyShift": 3,
+              "timerScale": 0.72
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Difficulty Contrast Showcase",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "At Grade 3, gentle drift speed, 10.5-second fade lifetimes, and obvious decoys give an average player ample time to spot real words."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Grade 3.",
+          "imageRelPath": "screenshots/04-showcase-grade-3.webp",
+          "alt": "End-of-clip state at Grade 3.",
+          "config": {
+            "configUrl": "../../index.html?difficulty=grade-3&seed=showcase-01",
+            "difficultyId": "grade-3",
+            "levelOrMode": "campaign-S1",
+            "seed": "showcase-01",
+            "params": {
+              "lifetimeMs": 10500,
+              "speedMult": 0.35,
+              "populationScale": 0.62,
+              "validRatio": 0.44,
+              "falsePenalty": 25,
+              "decoyShift": -2,
+              "timerScale": 1.5
+            }
+          }
+        },
+        {
+          "kind": "narration",
+          "text": "At Grade 10 Normal, standard drift physics, 5.5-second lifetimes, and mixed typos balance reading accuracy with crowd scanning."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Grade 10 (Normal).",
+          "imageRelPath": "screenshots/05-showcase-grade-10.webp",
+          "alt": "End-of-clip state at Grade 10 (Normal).",
+          "config": {
+            "configUrl": "../../index.html?seed=showcase-01",
+            "difficultyId": "grade-10",
+            "levelOrMode": "campaign-S1",
+            "seed": "showcase-01",
+            "params": {
+              "lifetimeMs": 5500,
+              "speedMult": 1,
+              "populationScale": 1,
+              "validRatio": 0.32,
+              "falsePenalty": 125,
+              "decoyShift": 0,
+              "timerScale": 1
+            }
+          }
+        },
+        {
+          "kind": "narration",
+          "text": "At Insane difficulty, fast drift, 2.9-second lifetimes, dense crowds, and steep false-click penalties punish any hesitation."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Insane.",
+          "imageRelPath": "screenshots/06-showcase-insane.webp",
+          "alt": "End-of-clip state at Insane.",
+          "config": {
+            "configUrl": "../../index.html?difficulty=insane&seed=showcase-01",
+            "difficultyId": "insane",
+            "levelOrMode": "campaign-S1",
+            "seed": "showcase-01",
+            "params": {
+              "lifetimeMs": 2900,
+              "speedMult": 1.7,
+              "populationScale": 1.36,
+              "validRatio": 0.22,
+              "falsePenalty": 325,
+              "decoyShift": 3,
+              "timerScale": 0.72
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Calibration Summary",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "All trial statistics, difficulty curves, and clickable configuration links are captured in the companion HTML report."
+        }
+      ]
+    }
+  ]
+}

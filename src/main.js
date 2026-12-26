@@ -1182,6 +1182,84 @@ async function boot() {
   // Expose lightweight debug hook for E2E verification
   window.__WHERES_WORDO__ = { state, startNewRound, getStage, mp, difficultySync };
 
+  // Standardized read-only playtest observation adapter (visible words & coordinates only; NEVER exposes isValid/correction)
+  window.__cognotikPlaytest = Object.freeze({
+    version: 1,
+    gameId: 'wheres-wordy',
+    getConfig() {
+      const diffId = state.diffId || difficultySync.get();
+      const diff = state.getActiveDifficulty();
+      const params = new URLSearchParams();
+      if (diffId && diffId !== DEFAULT_DIFFICULTY) params.set('difficulty', diffId);
+      if (state.seed) params.set('seed', state.seed);
+      if (state.classic) params.set('classic', '1');
+      const qs = params.toString();
+      return {
+        difficultyId: diffId,
+        levelOrMode: state.classic ? 'classic' : `${state.mode}-S${state.stageNum}`,
+        seed: state.seed || undefined,
+        params: {
+          lifetimeMs: diff.lifetimeMs,
+          speedMult: diff.speedMult,
+          populationScale: diff.populationScale,
+          validRatio: diff.validRatio,
+          falsePenalty: diff.falsePenalty,
+          decoyShift: diff.decoyShift,
+          timerScale: diff.timerScale,
+        },
+        shareUrl: qs ? `../../index.html?${qs}` : '../../index.html',
+      };
+    },
+    getPhase() {
+      if (state.status === 'won') return 'won';
+      if (state.status === 'lost') return 'lost';
+      if (state.status === 'paused') return 'paused';
+      if (state.status === 'welcome') return 'title';
+      return 'playing';
+    },
+    getMetrics() {
+      const found = state.scoring?.validFound ?? 0;
+      const quota = state.quota || 12;
+      const mistakes = (state.scoring?.falsePositives ?? 0) + (state.scoring?.falseNegatives ?? 0);
+      return {
+        score: state.scoring?.score ?? 0,
+        elapsedMs: Math.round(state.elapsedMs ?? 0),
+        lives: state.hearts,
+        moves: found + mistakes,
+        progress: quota > 0 ? Math.min(1, found / quota) : 0,
+        mistakes,
+        custom: {
+          found,
+          quota,
+          streak: state.scoring?.streak ?? 0,
+          accuracy: state.scoring?.getAccuracy?.() ?? 100,
+          stage: state.stageNum,
+        },
+      };
+    },
+    getVisibleState() {
+      const rect = canvas.getBoundingClientRect();
+      const visibleWords = state.words
+        .filter((w) => w.state === 'active')
+        .map((w) => ({
+          id: w.id,
+          text: w.text,
+          x: w.x,
+          y: w.y,
+          clientX: Math.round(rect.left + w.x),
+          clientY: Math.round(rect.top + w.y),
+          ageMs: Math.round(w.ageMs ?? 0),
+          lifetimeMs: Number.isFinite(w.lifetimeMs) ? Math.round(w.lifetimeMs) : -1,
+        }));
+      return {
+        ready: state.status === 'playing' && rect.width > 0 && rect.height > 0,
+        content: state.content,
+        canvasRect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+        words: visibleWords,
+      };
+    },
+  });
+
   syncWelcomeControls();
   const hasRoomParam =
     new URLSearchParams(window.location.search).has('room') && Boolean(window.CognotikMultiplayer);
